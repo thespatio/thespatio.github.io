@@ -43,12 +43,12 @@ const aboutLeadership = [
 // ==========================================================
 
 const aboutTeamMembers = [
-    {
-        name: "Saeed Sharif",
-        position: "Associate Director (Geospatial)",
-        category: "geospatial",
-        image: "assets/team/saeed-sharif.webp"
-    },
+  {
+    name: "Saeed Sharif",
+    position: "Associate Director (Geospatial)",
+    category: "geospatial",
+    image: "assets/team/saeed-sharif.webp"
+},
     {
         name: "Faisal Majeed",
         position: "Associate Director (Civil)",
