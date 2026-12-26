@@ -1,0 +1,13 @@
+THE SPATIO — High-definition Expertise illustrations
+
+All five new WebPs are original AI-generated illustrative assets created for this website revision.
+They are 1536 × 1024 pixels. They do not represent actual client projects, measured LiDAR data, an existing software product, or identified employees.
+
+uav-survey-hd.webp — UAV aerial survey concept
+lidar-urban-hd.webp — urban point-cloud concept
+lidar-corridor-hd.webp — corridor point-cloud concept
+transport-interchange-hd.webp — road and interchange concept
+gis-application-hd.webp — GIS web-application concept
+
+Additional HD visual assets are reused from the existing assets/experience directory.
+The prior public-domain USGS images and credits remain preserved in assets/expertise.
