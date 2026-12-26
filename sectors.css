@@ -1,0 +1,2238 @@
+
+/* ==========================================================
+   THE SPATIO
+   PREMIUM SECTORS PAGE
+========================================================== */
+
+
+/* ==========================================================
+   01. BRAND COLOURS
+========================================================== */
+
+.sectors-page {
+
+    --sector-dark: #25264b;
+
+    --sector-purple: #4c4a89;
+
+    --sector-red: #c63d50;
+
+    --sector-red-dark: #a93245;
+
+    --sector-white: #ffffff;
+
+    --sector-soft: #f7f7fb;
+
+    --sector-muted: #686d7d;
+
+    --sector-border: #dedfea;
+
+    --sector-shadow:
+        0 20px 50px rgba(37, 38, 75, 0.09);
+
+    font-family: "DM Sans", Arial, sans-serif;
+
+    color: var(--sector-dark);
+
+    background: var(--sector-white);
+
+}
+
+
+.sectors-page [hidden] {
+
+    display: none !important;
+
+}
+
+
+/* ==========================================================
+   02. OUR BUSINESS DROPDOWN
+========================================================== */
+
+.sector-business-active {
+
+    position: relative;
+
+    color: #4c4a89 !important;
+
+    background: transparent;
+
+    border: 0;
+
+}
+
+
+.sector-business-active::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    height: 3px;
+
+    background: #c63d50;
+
+}
+
+
+.sector-business-menu {
+
+    min-width: 290px;
+
+    padding: 10px;
+
+    border: 1px solid #ededf3;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 15px 40px rgba(37, 38, 75, 0.12);
+
+}
+
+
+.sector-business-menu .dropdown-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 15px 13px;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+
+    white-space: normal;
+
+}
+
+
+.sector-business-menu .dropdown-item > i:first-child {
+
+    color: #4c4a89;
+
+    font-size: 17px;
+
+}
+
+
+.sector-business-menu .dropdown-item span {
+
+    flex: 1;
+
+}
+
+
+.sector-business-menu .dropdown-item small {
+
+    font-size: 9px;
+
+    color: #737687;
+
+}
+
+
+.sector-business-menu .dropdown-item:hover,
+
+.sector-business-menu .sector-menu-current {
+
+    color: #4c4a89;
+
+    background: #f0f0f8;
+
+}
+
+
+.sector-menu-arrow {
+
+    font-size: 10px;
+
+    color: #c63d50;
+
+}
+
+
+/* ==========================================================
+   03. COMMON SECTION STYLES
+========================================================== */
+
+.sectors-wide-container {
+
+    max-width: 1680px;
+
+    padding-inline: clamp(24px, 4.5vw, 80px);
+
+}
+
+
+.sectors-kicker {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: var(--sector-red-dark);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    line-height: 1.6;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+
+}
+
+
+.sectors-kicker-line::after {
+
+    content: "";
+
+    width: 45px;
+
+    height: 1px;
+
+    background: var(--sector-red);
+
+    flex-shrink: 0;
+
+}
+
+
+/* ==========================================================
+   04. PREMIUM HERO
+========================================================== */
+
+.sectors-hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    padding: clamp(40px, 5.5vw, 95px) 0;
+
+    background: var(--sector-soft);
+
+}
+
+
+.sectors-hero-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    opacity: 0.5;
+
+    pointer-events: none;
+
+    background-image:
+
+        radial-gradient(
+            rgba(76, 74, 137, 0.12) 1px,
+            transparent 1px
+        );
+
+    background-size: 22px 22px;
+
+    mask-image: linear-gradient(
+
+        90deg,
+
+        transparent 30%,
+
+        black
+
+    );
+
+}
+
+
+.sectors-hero-grid {
+
+    display: grid;
+
+    grid-template-columns:
+
+        minmax(0, 0.95fr)
+
+        minmax(0, 1.05fr);
+
+    gap: 0;
+
+    align-items: center;
+
+}
+
+
+.sectors-hero-copy {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-width: 0;
+
+    padding-right: clamp(20px, 3vw, 50px);
+
+}
+
+
+.sectors-breadcrumb {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    font-size: 13px;
+
+    color: var(--sector-muted);
+
+    margin-bottom: 30px;
+
+}
+
+
+.sectors-breadcrumb a {
+
+    color: var(--sector-purple);
+
+    font-weight: 600;
+
+}
+
+
+.sectors-breadcrumb i {
+
+    font-size: 9px;
+
+}
+
+
+.sectors-hero h1 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(42px, 4.2vw, 78px);
+
+    font-weight: 600;
+
+    line-height: 1.08;
+
+    letter-spacing: -0.055em;
+
+    margin-bottom: 25px;
+
+}
+
+
+.sectors-hero h1 span {
+
+    display: block;
+
+    color: var(--sector-purple);
+
+    font-weight: 800;
+
+    margin-top: 8px;
+
+}
+
+
+.sectors-hero-copy p {
+
+    max-width: 540px;
+
+    color: var(--sector-muted);
+
+    font-size: clamp(16px, 1.3vw, 20px);
+
+    line-height: 1.85;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* ==========================================================
+   05. HERO BUTTON AND STATISTIC
+========================================================== */
+
+.sectors-hero-actions {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+.sectors-primary-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 14px 18px 14px 24px;
+
+    min-height: 60px;
+
+    background: var(--sector-purple);
+
+    border: 0;
+
+    border-radius: 5px;
+
+    color: var(--sector-white);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+
+        background 0.3s ease,
+
+        transform 0.3s ease,
+
+        box-shadow 0.3s ease;
+
+}
+
+
+.sectors-primary-button span {
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: var(--sector-purple);
+
+    background: var(--sector-white);
+
+    transition:
+
+        background 0.3s ease,
+
+        color 0.3s ease;
+
+}
+
+
+.sectors-primary-button:hover {
+
+    color: var(--sector-white);
+
+    background: var(--sector-dark);
+
+    transform: translateY(-3px);
+
+    box-shadow: var(--sector-shadow);
+
+}
+
+
+.sectors-primary-button:hover span {
+
+    color: var(--sector-white);
+
+    background: var(--sector-red);
+
+}
+
+
+.sectors-hero-stat {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.sectors-hero-stat strong {
+
+    color: var(--sector-purple);
+
+    font-size: 40px;
+
+    line-height: 1;
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+
+}
+
+
+.sectors-hero-stat > span {
+
+    max-width: 85px;
+
+    color: var(--sector-muted);
+
+    font-size: 12px;
+
+    line-height: 1.5;
+
+}
+
+
+/* ==========================================================
+   06. HERO IMAGE
+========================================================== */
+
+.sectors-hero-visual {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    min-height: clamp(480px, 39vw, 700px);
+
+    border-radius: 0 22px 22px 0;
+
+    background: #e5e5ef;
+
+}
+
+
+.sectors-hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.sectors-hero-visual:hover .sectors-hero-image {
+
+    transform: scale(1.025);
+
+}
+
+
+.sectors-hero-fade {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            #f7f7fb 0%,
+
+            rgba(247, 247, 251, 0.9) 5%,
+
+            rgba(247, 247, 251, 0.5) 15%,
+
+            rgba(247, 247, 251, 0) 35%
+
+        );
+
+}
+
+
+.sectors-hero-caption {
+
+    position: absolute;
+
+    z-index: 2;
+
+    right: 24px;
+
+    bottom: 24px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px 22px;
+
+    max-width: calc(100% - 48px);
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border-left: 4px solid var(--sector-red);
+
+    box-shadow: var(--sector-shadow);
+
+}
+
+
+.sectors-hero-caption i {
+
+    color: var(--sector-purple);
+
+    font-size: 26px;
+
+}
+
+
+.sectors-hero-caption span {
+
+    display: block;
+
+    color: var(--sector-muted);
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+}
+
+
+.sectors-hero-caption strong {
+
+    display: block;
+
+    margin-top: 5px;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ==========================================================
+   07. QUICK SECTOR NAVIGATION
+========================================================== */
+
+.sectors-navigation {
+
+    position: relative;
+
+    background: var(--sector-white);
+
+    border-top: 1px solid var(--sector-border);
+
+    border-bottom: 1px solid var(--sector-border);
+
+}
+
+
+.sectors-navigation-inner {
+
+    display: grid;
+
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+
+}
+
+
+.sectors-nav-link {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    min-height: 125px;
+
+    padding: 20px 10px;
+
+    border-right: 1px solid var(--sector-border);
+
+    color: var(--sector-dark);
+
+    text-align: center;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    line-height: 1.5;
+
+    transition:
+
+        color 0.3s ease,
+
+        background 0.3s ease;
+
+}
+
+
+.sectors-nav-link:last-child {
+
+    border-right: 0;
+
+}
+
+
+.sectors-nav-link > i {
+
+    color: var(--sector-purple);
+
+    font-size: 27px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.sectors-nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 0;
+
+    height: 3px;
+
+    background: var(--sector-red);
+
+    transition: width 0.3s ease;
+
+}
+
+
+.sectors-nav-link:hover,
+
+.sectors-nav-link.active {
+
+    color: var(--sector-purple);
+
+    background: var(--sector-soft);
+
+}
+
+
+.sectors-nav-link:hover::after,
+
+.sectors-nav-link.active::after {
+
+    width: 100%;
+
+}
+
+
+.sectors-nav-link:hover > i {
+
+    transform: translateY(-3px);
+
+}
+
+
+/* ==========================================================
+   08. SECTOR COLLECTION
+========================================================== */
+
+.sectors-collection {
+
+    padding: clamp(60px, 7vw, 110px) 0;
+
+}
+
+
+.sectors-section-heading {
+
+    max-width: 830px;
+
+    margin-bottom: 60px;
+
+}
+
+
+.sectors-section-heading h2,
+
+.sectors-cta-inner h2 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(34px, 4vw, 58px);
+
+    font-weight: 700;
+
+    letter-spacing: -0.045em;
+
+    line-height: 1.15;
+
+    margin-bottom: 20px;
+
+}
+
+
+.sectors-section-heading p,
+
+.sectors-cta-inner p {
+
+    color: var(--sector-muted);
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================================
+   09. ALTERNATING SECTOR LAYOUT
+========================================================== */
+
+.sector-item {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+
+        minmax(0, 1fr)
+
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: clamp(35px, 5vw, 80px);
+
+    padding: 55px 0;
+
+    border-top: 1px solid var(--sector-border);
+
+    scroll-margin-top: 115px;
+
+}
+
+
+.sector-item:first-child {
+
+    padding-top: 30px;
+
+}
+
+
+.sector-item:last-child {
+
+    padding-bottom: 0;
+
+}
+
+
+.sector-item.sector-reverse .sector-visual {
+
+    order: 2;
+
+}
+
+
+.sector-item.sector-reverse .sector-content {
+
+    order: 1;
+
+}
+
+
+/* ==========================================================
+   10. SECTOR IMAGE GRAPHICS
+========================================================== */
+
+.sector-visual {
+
+    position: relative;
+
+    isolation: isolate;
+
+    min-width: 0;
+
+    padding: 10px 10px 10px 0;
+
+}
+
+
+.sector-image-outline {
+
+    position: absolute;
+
+    top: -5px;
+
+    left: -12px;
+
+    z-index: -1;
+
+    width: 58%;
+
+    height: 70%;
+
+    border-top: 2px solid var(--sector-red);
+
+    border-left: 2px solid var(--sector-red);
+
+}
+
+
+.sector-image-wrap {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 6px;
+
+    aspect-ratio: 4 / 3;
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #e5e5f0,
+
+            #f3f3f9
+
+        );
+
+    box-shadow: var(--sector-shadow);
+
+}
+
+
+.sector-image-wrap img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.sector-item:hover .sector-image-wrap img {
+
+    transform: scale(1.035);
+
+}
+
+
+/* Image Fallback */
+
+.sector-image-fallback {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    color: var(--sector-purple);
+
+    font-size: 14px;
+
+}
+
+
+.sector-image-fallback i {
+
+    font-size: 46px;
+
+}
+
+
+/* Decorative Dots */
+
+.sector-dot-pattern {
+
+    position: absolute;
+
+    z-index: 1;
+
+    bottom: -12px;
+
+    right: -10px;
+
+    width: 110px;
+
+    height: 110px;
+
+    background-image:
+
+        radial-gradient(
+
+            var(--sector-purple) 1.4px,
+
+            transparent 1.4px
+
+        );
+
+    background-size: 12px 12px;
+
+    opacity: 0.35;
+
+    pointer-events: none;
+
+}
+
+
+/* Sector Number Overlay */
+
+.sector-image-number {
+
+    position: absolute;
+
+    z-index: 2;
+
+    right: 0;
+
+    bottom: 30px;
+
+    padding: 15px 23px;
+
+    background: var(--sector-purple);
+
+    border-bottom: 4px solid var(--sector-red);
+
+    color: var(--sector-white);
+
+    box-shadow: var(--sector-shadow);
+
+}
+
+
+.sector-image-number span {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+}
+
+
+.sector-image-number strong {
+
+    display: block;
+
+    font-size: 42px;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+}
+
+
+/* ==========================================================
+   11. SECTOR TEXT CONTENT
+========================================================== */
+
+.sector-content {
+
+    min-width: 0;
+
+}
+
+
+.sector-category {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 18px;
+
+    color: var(--sector-red-dark);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.8px;
+
+    line-height: 1.6;
+
+    text-transform: uppercase;
+
+}
+
+
+.sector-category::before {
+
+    content: "";
+
+    width: 26px;
+
+    height: 2px;
+
+    background: var(--sector-red);
+
+    flex-shrink: 0;
+
+}
+
+
+.sector-title {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    color: var(--sector-dark);
+
+    font-size: clamp(30px, 3.4vw, 48px);
+
+    font-weight: 800;
+
+    letter-spacing: -0.045em;
+
+    line-height: 1.15;
+
+    margin-bottom: 20px;
+
+}
+
+
+.sector-description {
+
+    color: var(--sector-muted);
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ==========================================================
+   12. KEY CAPABILITIES
+========================================================== */
+
+.sector-capabilities {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 9px;
+
+    margin-bottom: 28px;
+
+}
+
+
+.sector-capability {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 8px 12px;
+
+    border: 1px solid var(--sector-border);
+
+    border-radius: 4px;
+
+    background: var(--sector-soft);
+
+    color: var(--sector-purple);
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.sector-capability i {
+
+    color: var(--sector-red);
+
+    font-size: 11px;
+
+}
+
+
+/* ==========================================================
+   13. EXPANDABLE TECHNICAL DETAILS
+========================================================== */
+
+.sector-details {
+
+    margin-bottom: 24px;
+
+    border-top: 1px solid var(--sector-border);
+
+    border-bottom: 1px solid var(--sector-border);
+
+}
+
+
+.sector-details summary {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 18px;
+
+    padding: 17px 0;
+
+    color: var(--sector-purple);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    list-style: none;
+
+}
+
+
+.sector-details summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+.sector-details summary::marker {
+
+    content: "";
+
+}
+
+
+.sector-details summary i {
+
+    font-size: 17px;
+
+    color: var(--sector-red);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.sector-details[open] summary i {
+
+    transform: rotate(45deg);
+
+}
+
+
+.sector-details-content {
+
+    padding: 0 0 20px;
+
+}
+
+
+.sector-details-content ul {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 10px;
+
+    padding: 0;
+
+    margin: 0;
+
+    list-style: none;
+
+}
+
+
+.sector-details-content li {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    color: var(--sector-muted);
+
+    font-size: 14px;
+
+    line-height: 1.65;
+
+}
+
+
+.sector-details-content li i {
+
+    margin-top: 2px;
+
+    color: var(--sector-purple);
+
+    flex-shrink: 0;
+
+}
+
+
+/* ==========================================================
+   14. SECTOR ENQUIRY LINK
+========================================================== */
+
+.sector-enquiry-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding-bottom: 8px;
+
+    border-bottom: 1px solid var(--sector-red);
+
+    color: var(--sector-purple);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition: color 0.3s ease;
+
+}
+
+
+.sector-enquiry-link i {
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.sector-enquiry-link:hover {
+
+    color: var(--sector-red);
+
+}
+
+
+.sector-enquiry-link:hover i {
+
+    transform: translate(3px, -3px);
+
+}
+
+
+/* ==========================================================
+   15. INTEGRATED APPROACH SECTION
+========================================================== */
+
+.sectors-approach {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    padding: clamp(60px, 7vw, 110px) 0;
+
+    background:
+
+        linear-gradient(
+
+            125deg,
+
+            #25264b,
+
+            #353763,
+
+            #4c4a89
+
+        );
+
+    color: var(--sector-white);
+
+}
+
+
+.sectors-approach-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background-image:
+
+        repeating-radial-gradient(
+
+            ellipse at 100% 0%,
+
+            transparent 0,
+
+            transparent 28px,
+
+            rgba(255, 255, 255, 0.06) 29px,
+
+            transparent 30px
+
+        );
+
+}
+
+
+.sectors-approach .sectors-kicker {
+
+    color: #ffb1ba;
+
+}
+
+
+.sectors-approach h2 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(35px, 4vw, 58px);
+
+    font-weight: 700;
+
+    line-height: 1.15;
+
+    letter-spacing: -0.045em;
+
+    margin-bottom: 23px;
+
+}
+
+
+.sectors-approach p {
+
+    color: #dcddec;
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+}
+
+
+/* ==========================================================
+   16. WORKFLOW GRAPHICS
+========================================================== */
+
+.sectors-workflow {
+
+    display: grid;
+
+    gap: 16px;
+
+}
+
+
+.sectors-workflow-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    padding: 25px;
+
+    border: 1px solid rgba(255, 255, 255, 0.16);
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    transition:
+
+        transform 0.3s ease,
+
+        background 0.3s ease;
+
+}
+
+
+.sectors-workflow-item:hover {
+
+    transform: translateX(5px);
+
+    background: rgba(255, 255, 255, 0.12);
+
+}
+
+
+.sectors-workflow-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 55px;
+
+    height: 55px;
+
+    flex-shrink: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 9px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: #ffb1ba;
+
+    font-size: 25px;
+
+}
+
+
+.sectors-workflow-item span {
+
+    display: block;
+
+    color: #ffb1ba;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 7px;
+
+}
+
+
+.sectors-workflow-item h3 {
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    margin-bottom: 9px;
+
+}
+
+
+.sectors-workflow-item p {
+
+    font-size: 14px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================================
+   17. CONTACT CALL TO ACTION
+========================================================== */
+
+.sectors-cta-section {
+
+    padding: clamp(45px, 6vw, 85px) 0;
+
+    background: var(--sector-soft);
+
+}
+
+
+.sectors-cta-inner {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 35px;
+
+}
+
+
+.sectors-cta-inner > div {
+
+    max-width: 750px;
+
+}
+
+
+.sectors-cta-inner .sectors-primary-button {
+
+    flex-shrink: 0;
+
+}
+
+
+/* ==========================================================
+   18. SCROLL ANIMATIONS
+========================================================== */
+
+.sector-reveal {
+
+    transition:
+
+        transform 0.7s ease,
+
+        opacity 0.7s ease;
+
+}
+
+
+.sector-reveal.sector-pending {
+
+    opacity: 0;
+
+    transform: translateY(25px);
+
+}
+
+
+/* ==========================================================
+   19. ACCESSIBILITY
+========================================================== */
+
+.sectors-page a:focus-visible,
+
+.sectors-page button:focus-visible,
+
+.sectors-page summary:focus-visible {
+
+    outline: 3px solid var(--sector-red);
+
+    outline-offset: 4px;
+
+}
+
+
+/* ==========================================================
+   20. LARGE DESKTOP
+========================================================== */
+
+@media (min-width: 1600px) {
+
+    .sectors-collection .container {
+
+        max-width: 1500px;
+
+    }
+
+
+    .sector-item {
+
+        gap: 95px;
+
+        padding: 70px 0;
+
+    }
+
+}
+
+
+/* ==========================================================
+   21. LAPTOP RESPONSIVENESS
+========================================================== */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .sectors-hero h1 {
+
+        font-size: 48px;
+
+    }
+
+
+    .sector-item {
+
+        gap: 35px;
+
+    }
+
+
+    .sectors-nav-link {
+
+        font-size: 11px;
+
+    }
+
+
+    .sector-title {
+
+        font-size: 34px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   22. TABLET RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .sectors-hero-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 35px;
+
+    }
+
+
+    .sectors-hero-copy {
+
+        padding-right: 0;
+
+    }
+
+
+    .sectors-hero h1 {
+
+        font-size: clamp(43px, 7vw, 70px);
+
+    }
+
+
+    .sectors-hero-visual {
+
+        min-height: 420px;
+
+        border-radius: 15px;
+
+    }
+
+
+    .sectors-hero-fade {
+
+        display: none;
+
+    }
+
+
+    .sectors-navigation-inner {
+
+        display: flex;
+
+        overflow-x: auto;
+
+        scrollbar-width: thin;
+
+        scrollbar-color: #b9b8d1 transparent;
+
+    }
+
+
+    .sectors-nav-link {
+
+        flex: 0 0 140px;
+
+        min-height: 115px;
+
+    }
+
+
+    .sector-item {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 35px;
+
+        padding: 45px 0;
+
+    }
+
+
+    .sector-item.sector-reverse .sector-visual {
+
+        order: 0;
+
+    }
+
+
+    .sector-item.sector-reverse .sector-content {
+
+        order: 0;
+
+    }
+
+
+    .sector-image-wrap {
+
+        aspect-ratio: 3 / 2;
+
+    }
+
+
+    .sectors-section-heading {
+
+        margin-bottom: 35px;
+
+    }
+
+
+    .sectors-cta-inner {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}
+
+
+/* ==========================================================
+   23. MOBILE RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 575px) {
+
+    .sectors-hero {
+
+        padding: 30px 0 40px;
+
+    }
+
+
+    .sectors-wide-container {
+
+        padding-inline: 20px;
+
+    }
+
+
+    .sectors-breadcrumb {
+
+        margin-bottom: 22px;
+
+        font-size: 12px;
+
+    }
+
+
+    .sectors-kicker {
+
+        font-size: 10px;
+
+        letter-spacing: 1.6px;
+
+    }
+
+
+    .sectors-kicker-line::after {
+
+        width: 25px;
+
+    }
+
+
+    .sectors-hero h1 {
+
+        font-size: clamp(36px, 10vw, 50px);
+
+        line-height: 1.13;
+
+    }
+
+
+    .sectors-hero-copy p {
+
+        font-size: 15px;
+
+    }
+
+
+    .sectors-hero-actions {
+
+        gap: 20px;
+
+    }
+
+
+    .sectors-primary-button {
+
+        width: 100%;
+
+    }
+
+
+    .sectors-hero-visual {
+
+        min-height: 300px;
+
+        border-radius: 10px;
+
+    }
+
+
+    .sectors-hero-caption {
+
+        right: 12px;
+
+        bottom: 12px;
+
+        max-width: calc(100% - 24px);
+
+        padding: 12px;
+
+        gap: 10px;
+
+    }
+
+
+    .sectors-hero-caption strong {
+
+        font-size: 9px;
+
+    }
+
+
+    .sectors-hero-caption span {
+
+        font-size: 8px;
+
+    }
+
+
+    .sectors-hero-caption i {
+
+        font-size: 20px;
+
+    }
+
+
+    .sectors-nav-link {
+
+        min-height: 100px;
+
+        flex-basis: 120px;
+
+        font-size: 11px;
+
+    }
+
+
+    .sectors-nav-link > i {
+
+        font-size: 23px;
+
+    }
+
+
+    .sectors-collection {
+
+        padding: 45px 0;
+
+    }
+
+
+    .sectors-section-heading h2,
+
+    .sectors-cta-inner h2 {
+
+        font-size: 34px;
+
+    }
+
+
+    .sectors-section-heading p,
+
+    .sectors-cta-inner p {
+
+        font-size: 15px;
+
+    }
+
+
+    .sector-item {
+
+        padding: 40px 0;
+
+        gap: 28px;
+
+        scroll-margin-top: 100px;
+
+    }
+
+
+    .sector-visual {
+
+        padding-right: 5px;
+
+        margin-left: 8px;
+
+    }
+
+
+    .sector-image-wrap {
+
+        aspect-ratio: 4 / 3;
+
+    }
+
+
+    .sector-dot-pattern {
+
+        width: 65px;
+
+        height: 65px;
+
+        right: -4px;
+
+    }
+
+
+    .sector-image-number {
+
+        padding: 11px 17px;
+
+        bottom: 20px;
+
+    }
+
+
+    .sector-image-number strong {
+
+        font-size: 32px;
+
+    }
+
+
+    .sector-category {
+
+        font-size: 10px;
+
+        letter-spacing: 1.4px;
+
+    }
+
+
+    .sector-title {
+
+        font-size: 32px;
+
+    }
+
+
+    .sector-description {
+
+        font-size: 15px;
+
+        line-height: 1.8;
+
+    }
+
+
+    .sector-capability {
+
+        font-size: 11px;
+
+    }
+
+
+    .sectors-workflow-item {
+
+        padding: 20px 15px;
+
+        gap: 14px;
+
+    }
+
+
+    .sectors-workflow-icon {
+
+        width: 44px;
+
+        height: 44px;
+
+        font-size: 20px;
+
+    }
+
+
+    .sectors-workflow-item h3 {
+
+        font-size: 18px;
+
+    }
+
+
+    .sectors-workflow-item p {
+
+        font-size: 13px;
+
+    }
+
+
+    .sectors-cta-inner .sectors-primary-button {
+
+        width: 100%;
+
+    }
+
+
+    .sector-business-menu {
+
+        min-width: 0;
+
+        width: 100%;
+
+    }
+
+}
+
+
+/* ==========================================================
+   24. REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sectors-page *,
+
+    .sectors-page *::before,
+
+    .sectors-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+
+    .sector-reveal.sector-pending {
+
+        opacity: 1;
+
+        transform: none;
+
+    }
+
+
+    .sector-item:hover .sector-image-wrap img,
+
+    .sectors-hero-visual:hover .sectors-hero-image,
+
+    .sectors-workflow-item:hover,
+
+    .sectors-primary-button:hover {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* ==========================================================
+   END OF THE SPATIO SECTORS STYLESHEET
+========================================================== */

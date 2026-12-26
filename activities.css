@@ -1,0 +1,2226 @@
+
+/* ==========================================================
+   THE SPATIO
+   FIELD OF ACTIVITIES PAGE
+   PREMIUM MAKE-INSPIRED DESIGN
+========================================================== */
+
+
+/* ==========================================================
+   01. BRAND VARIABLES
+========================================================== */
+
+.activities-page {
+
+    --act-dark: #25264b;
+    --act-purple: #4c4a89;
+    --act-red: #c63d50;
+    --act-red-dark: #a93245;
+    --act-white: #ffffff;
+    --act-soft: #f7f7fb;
+    --act-muted: #686d7d;
+    --act-border: #dedfea;
+
+    --act-shadow:
+        0 18px 45px rgba(37, 38, 75, 0.09);
+
+    color: var(--act-dark);
+
+    background: var(--act-white);
+
+    font-family: "DM Sans", Arial, sans-serif;
+
+}
+
+
+.activities-page [hidden] {
+
+    display: none !important;
+
+}
+
+
+.activities-page a {
+
+    text-decoration: none;
+
+}
+
+
+/* ==========================================================
+   02. ACTIVE NAVIGATION
+========================================================== */
+
+.activities-business-active {
+
+    position: relative;
+
+    color: #4c4a89 !important;
+
+    background: transparent;
+
+    border: 0;
+
+}
+
+
+.activities-business-active::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    height: 3px;
+
+    background: #c63d50;
+
+}
+
+
+.spatio-business-dropdown .activities-current-link {
+
+    background: #f0f0f8;
+
+    color: #4c4a89;
+
+    font-weight: 700;
+
+}
+
+
+/* ==========================================================
+   03. COMMON STYLES
+========================================================== */
+
+.activities-wide-container {
+
+    width: 100%;
+
+    max-width: 1680px;
+
+    padding-inline: clamp(24px, 4.5vw, 80px);
+
+}
+
+
+.activities-kicker {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: var(--act-red-dark);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    line-height: 1.6;
+
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+
+}
+
+
+.activities-kicker-line::after {
+
+    content: "";
+
+    width: 42px;
+
+    height: 1px;
+
+    background: var(--act-red);
+
+    flex-shrink: 0;
+
+}
+
+
+/* ==========================================================
+   04. PREMIUM HERO SECTION
+========================================================== */
+
+.activities-hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    padding: clamp(40px, 5.5vw, 90px) 0;
+
+    background: var(--act-soft);
+
+}
+
+
+.activities-hero-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background-image:
+
+        repeating-radial-gradient(
+
+            ellipse at 100% 70%,
+
+            transparent 0,
+
+            transparent 29px,
+
+            rgba(76, 74, 137, 0.045) 30px,
+
+            transparent 31px
+
+        );
+
+}
+
+
+.activities-hero-grid {
+
+    display: grid;
+
+    grid-template-columns:
+
+        minmax(0, 0.9fr)
+
+        minmax(0, 1.2fr);
+
+    align-items: center;
+
+    gap: 0;
+
+}
+
+
+.activities-hero-copy {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-width: 0;
+
+    padding-right: clamp(25px, 3vw, 55px);
+
+}
+
+
+/* Breadcrumb */
+
+.activities-breadcrumb {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 11px;
+
+    font-size: 13px;
+
+    color: var(--act-muted);
+
+    margin-bottom: 30px;
+
+}
+
+
+.activities-breadcrumb a {
+
+    color: var(--act-purple);
+
+    font-weight: 600;
+
+}
+
+
+.activities-breadcrumb i {
+
+    font-size: 9px;
+
+}
+
+
+.activities-breadcrumb a:hover {
+
+    color: var(--act-red);
+
+}
+
+
+/* Main Hero Heading */
+
+.activities-hero h1 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(45px, 4.6vw, 82px);
+
+    font-weight: 600;
+
+    letter-spacing: -0.06em;
+
+    line-height: 1.08;
+
+    color: var(--act-dark);
+
+    margin: 0 0 25px;
+
+}
+
+
+.activities-hero h1 > span {
+
+    display: block;
+
+    color: var(--act-purple);
+
+    font-weight: 800;
+
+    margin-top: 7px;
+
+}
+
+
+.activities-hero-copy > p {
+
+    max-width: 530px;
+
+    color: var(--act-muted);
+
+    font-size: clamp(16px, 1.3vw, 20px);
+
+    line-height: 1.85;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* ==========================================================
+   05. BUTTONS AND LINKS
+========================================================== */
+
+.activities-hero-actions {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+.activities-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 22px;
+
+    min-height: 60px;
+
+    padding: 13px 18px 13px 24px;
+
+    background: var(--act-purple);
+
+    color: var(--act-white);
+
+    border-radius: 4px;
+
+    border: 0;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition:
+
+        background 0.3s ease,
+
+        transform 0.3s ease,
+
+        box-shadow 0.3s ease;
+
+}
+
+
+.activities-button > span {
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: var(--act-white);
+
+    color: var(--act-purple);
+
+    transition: background 0.3s ease;
+
+}
+
+
+.activities-button:hover {
+
+    background: var(--act-dark);
+
+    color: var(--act-white);
+
+    transform: translateY(-3px);
+
+    box-shadow: var(--act-shadow);
+
+}
+
+
+.activities-button:hover > span {
+
+    background: var(--act-red);
+
+    color: var(--act-white);
+
+}
+
+
+.activities-text-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid var(--act-red);
+
+    color: var(--act-dark);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+.activities-text-link:hover {
+
+    color: var(--act-red);
+
+}
+
+
+/* ==========================================================
+   06. HERO PHOTOGRAPH
+========================================================== */
+
+.activities-hero-visual {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    min-height: clamp(500px, 39vw, 700px);
+
+    border-radius: 0 24px 24px 0;
+
+    background: #e7e7ef;
+
+}
+
+
+.activities-hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    display: block;
+
+    transition: transform 0.85s ease;
+
+}
+
+
+.activities-hero-visual:hover .activities-hero-image {
+
+    transform: scale(1.025);
+
+}
+
+
+/* MAKE-Inspired Image Blending */
+
+.activities-hero-fade {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    background: linear-gradient(
+
+        90deg,
+
+        #f7f7fb 0%,
+
+        rgba(247, 247, 251, 0.92) 5%,
+
+        rgba(247, 247, 251, 0.55) 15%,
+
+        rgba(247, 247, 251, 0) 35%
+
+    );
+
+}
+
+
+/* Hero Image Caption */
+
+.activities-image-caption {
+
+    position: absolute;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    max-width: calc(100% - 50px);
+
+    padding: 18px 22px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-left: 4px solid var(--act-red);
+
+    box-shadow: var(--act-shadow);
+
+}
+
+
+.activities-image-caption > i {
+
+    font-size: 25px;
+
+    color: var(--act-purple);
+
+}
+
+
+.activities-image-caption span {
+
+    display: block;
+
+    color: var(--act-muted);
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+}
+
+
+.activities-image-caption strong {
+
+    display: block;
+
+    color: var(--act-dark);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    letter-spacing: 1px;
+
+    margin-top: 5px;
+
+}
+
+
+/* ==========================================================
+   07. INTRODUCTION STRIP
+========================================================== */
+
+.activities-intro-strip {
+
+    padding: 35px 0;
+
+    border-top: 1px solid var(--act-border);
+
+    border-bottom: 1px solid var(--act-border);
+
+    background: var(--act-white);
+
+}
+
+
+.activities-intro-inner {
+
+    display: grid;
+
+    grid-template-columns:
+
+        auto
+
+        minmax(0, 1fr)
+
+        auto;
+
+    align-items: center;
+
+    gap: 40px;
+
+}
+
+
+.activities-intro-number {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding-right: 40px;
+
+    border-right: 1px solid var(--act-border);
+
+}
+
+
+.activities-intro-number strong {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: 65px;
+
+    color: var(--act-purple);
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: -3px;
+
+}
+
+
+.activities-intro-number span {
+
+    color: var(--act-dark);
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    font-weight: 600;
+
+}
+
+
+.activities-intro-inner > p {
+
+    max-width: 650px;
+
+    margin: 0;
+
+    color: var(--act-muted);
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+}
+
+
+.activities-intro-icon {
+
+    color: var(--act-purple);
+
+    font-size: 48px;
+
+    opacity: 0.8;
+
+}
+
+
+/* ==========================================================
+   08. ACTIVITIES COLLECTION
+========================================================== */
+
+.activities-collection {
+
+    padding: clamp(60px, 7vw, 110px) 0;
+
+    scroll-margin-top: 100px;
+
+}
+
+
+.activities-section-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    gap: 45px;
+
+    margin-bottom: 40px;
+
+}
+
+
+.activities-section-heading h2,
+
+.activities-cta h2 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(32px, 3.8vw, 54px);
+
+    font-weight: 700;
+
+    letter-spacing: -0.045em;
+
+    line-height: 1.15;
+
+    margin-bottom: 0;
+
+}
+
+
+.activities-section-heading > p {
+
+    max-width: 420px;
+
+    color: var(--act-muted);
+
+    font-size: 15px;
+
+    line-height: 1.85;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================================
+   09. ACTIVITY CATEGORY FILTERS
+========================================================== */
+
+.activities-filter-bar {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 20px 0;
+
+    border-top: 1px solid var(--act-border);
+
+    border-bottom: 1px solid var(--act-border);
+
+}
+
+
+.activity-filter {
+
+    padding: 12px 20px;
+
+    border: 1px solid transparent;
+
+    border-radius: 4px;
+
+    background: transparent;
+
+    color: var(--act-muted);
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition:
+
+        color 0.25s ease,
+
+        background 0.25s ease,
+
+        border-color 0.25s ease;
+
+}
+
+
+.activity-filter:hover {
+
+    color: var(--act-purple);
+
+    border-color: var(--act-border);
+
+}
+
+
+.activity-filter.active {
+
+    color: var(--act-white);
+
+    background: var(--act-purple);
+
+    border-color: var(--act-purple);
+
+}
+
+
+/* Results Toolbar */
+
+.activities-results {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 22px 0;
+
+    color: var(--act-muted);
+
+    font-size: 13px;
+
+}
+
+
+.activities-results-label {
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+
+    font-weight: 700;
+
+}
+
+
+/* ==========================================================
+   10. PREMIUM TWO-COLUMN ACTIVITY GRID
+========================================================== */
+
+.activities-grid {
+
+    display: grid;
+
+    grid-template-columns:
+
+        repeat(2, minmax(0, 1fr));
+
+    gap: 32px;
+
+}
+
+
+.activity-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: var(--act-white);
+
+    border: 1px solid var(--act-border);
+
+    border-radius: 5px;
+
+    transition:
+
+        transform 0.35s ease,
+
+        box-shadow 0.35s ease,
+
+        border-color 0.35s ease;
+
+}
+
+
+.activity-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: var(--act-shadow);
+
+    border-color: rgba(76, 74, 137, 0.3);
+
+}
+
+
+/* ==========================================================
+   11. ACTIVITY CARD PHOTOGRAPHS
+========================================================== */
+
+.activity-image-wrap {
+
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    aspect-ratio: 16 / 10;
+
+    background: linear-gradient(
+
+        135deg,
+
+        #dfe0ec,
+
+        #f0f0f7
+
+    );
+
+}
+
+
+.activity-image-wrap img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.activity-card:hover .activity-image-wrap img {
+
+    transform: scale(1.045);
+
+}
+
+
+/* Photograph Number */
+
+.activity-image-number {
+
+    position: absolute;
+
+    top: 20px;
+
+    left: 20px;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 48px;
+
+    height: 48px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    color: var(--act-purple);
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+    border-bottom: 3px solid var(--act-red);
+
+}
+
+
+/* Activity Icon */
+
+.activity-image-icon {
+
+    position: absolute;
+
+    bottom: 0;
+
+    right: 25px;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 64px;
+
+    height: 64px;
+
+    background: var(--act-purple);
+
+    color: var(--act-white);
+
+    font-size: 30px;
+
+}
+
+
+/* Missing Photograph Fallback */
+
+.activity-image-fallback {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    color: var(--act-purple);
+
+}
+
+
+.activity-image-fallback i {
+
+    font-size: 50px;
+
+}
+
+
+.activity-image-fallback span {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+/* ==========================================================
+   12. ACTIVITY CARD CONTENT
+========================================================== */
+
+.activity-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: clamp(24px, 3vw, 40px);
+
+}
+
+
+.activity-category {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--act-red-dark);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.8px;
+
+    line-height: 1.5;
+
+    text-transform: uppercase;
+
+    margin-bottom: 15px;
+
+}
+
+
+.activity-category::before {
+
+    content: "";
+
+    width: 23px;
+
+    height: 2px;
+
+    background: var(--act-red);
+
+    flex-shrink: 0;
+
+}
+
+
+.activity-title {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(25px, 2.6vw, 36px);
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+
+    line-height: 1.2;
+
+    color: var(--act-dark);
+
+    margin-bottom: 17px;
+
+}
+
+
+.activity-description {
+
+    color: var(--act-muted);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ==========================================================
+   13. TECHNICAL CAPABILITIES
+========================================================== */
+
+.activity-capabilities {
+
+    padding: 0;
+
+    margin: 0 0 25px;
+
+    list-style: none;
+
+    display: grid;
+
+    gap: 12px;
+
+}
+
+
+.activity-capabilities li {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 11px;
+
+    color: var(--act-muted);
+
+    font-size: 14px;
+
+    line-height: 1.65;
+
+}
+
+
+.activity-capabilities li i {
+
+    flex-shrink: 0;
+
+    color: var(--act-purple);
+
+    font-size: 16px;
+
+    margin-top: 1px;
+
+}
+
+
+/* ==========================================================
+   14. CARD ACTIONS
+========================================================== */
+
+.activity-bottom {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding-top: 20px;
+
+    margin-top: auto;
+
+    border-top: 1px solid var(--act-border);
+
+}
+
+
+.activity-expand-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 5px 0;
+
+    border: 0;
+
+    background: transparent;
+
+    color: var(--act-purple);
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+}
+
+
+.activity-expand-button i {
+
+    color: var(--act-red);
+
+}
+
+
+.activity-enquiry-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--act-dark);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+.activity-enquiry-link i {
+
+    color: var(--act-red);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.activity-enquiry-link:hover {
+
+    color: var(--act-purple);
+
+}
+
+
+.activity-enquiry-link:hover i {
+
+    transform: translate(3px, -3px);
+
+}
+
+
+/* ==========================================================
+   15. APPROACH SECTION
+========================================================== */
+
+.activities-approach {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    padding: clamp(65px, 7vw, 110px) 0;
+
+    background: linear-gradient(
+
+        130deg,
+
+        #25264b,
+
+        #353763,
+
+        #4c4a89
+
+    );
+
+    color: var(--act-white);
+
+}
+
+
+.activities-approach-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background-image:
+
+        repeating-radial-gradient(
+
+            ellipse at 100% 0%,
+
+            transparent 0,
+
+            transparent 30px,
+
+            rgba(255, 255, 255, 0.06) 31px,
+
+            transparent 32px
+
+        );
+
+}
+
+
+.activities-approach .activities-kicker {
+
+    color: #ffb1ba;
+
+}
+
+
+.activities-approach h2 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(32px, 3.9vw, 56px);
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    letter-spacing: -1.5px;
+
+    margin-bottom: 24px;
+
+}
+
+
+.activities-approach p {
+
+    color: #dedfec;
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+}
+
+
+.activities-light-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 0;
+
+    margin-top: 10px;
+
+    border-bottom: 1px solid #ffb1ba;
+
+    color: var(--act-white);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+.activities-light-link:hover {
+
+    color: #ffb1ba;
+
+}
+
+
+/* ==========================================================
+   16. PROCESS GRAPHICS
+========================================================== */
+
+.activities-process {
+
+    display: grid;
+
+    gap: 16px;
+
+}
+
+
+.activities-process-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 22px;
+
+    padding: 24px;
+
+    border: 1px solid rgba(255, 255, 255, 0.16);
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border-radius: 8px;
+
+    transition:
+
+        transform 0.3s ease,
+
+        background 0.3s ease;
+
+}
+
+
+.activities-process-item:hover {
+
+    transform: translateX(5px);
+
+    background: rgba(255, 255, 255, 0.1);
+
+}
+
+
+.activities-process-icon {
+
+    width: 56px;
+
+    height: 56px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    color: #ffb1ba;
+
+    font-size: 25px;
+
+}
+
+
+.activities-process-item span {
+
+    display: block;
+
+    font-size: 10px;
+
+    color: #ffb1ba;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 9px;
+
+}
+
+
+.activities-process-item h3 {
+
+    color: var(--act-white);
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+}
+
+
+.activities-process-item p {
+
+    font-size: 14px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================================
+   17. CONTACT CALL TO ACTION
+========================================================== */
+
+.activities-cta {
+
+    background: var(--act-soft);
+
+    padding: clamp(50px, 6vw, 90px) 0;
+
+}
+
+
+.activities-cta-inner {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 40px;
+
+}
+
+
+.activities-cta-inner > div {
+
+    max-width: 750px;
+
+}
+
+
+.activities-cta-inner p {
+
+    color: var(--act-muted);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin: 20px 0 0;
+
+}
+
+
+.activities-cta-inner .activities-button {
+
+    flex-shrink: 0;
+
+}
+
+
+/* ==========================================================
+   18. CARD ENTRANCE ANIMATION
+========================================================== */
+
+.activity-card-enter {
+
+    animation: activityEnter 0.55s ease both;
+
+}
+
+
+@keyframes activityEnter {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(18px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+   19. ACCESSIBILITY
+========================================================== */
+
+.activities-page a:focus-visible,
+
+.activities-page button:focus-visible {
+
+    outline: 3px solid var(--act-red);
+
+    outline-offset: 4px;
+
+}
+
+
+/* ==========================================================
+   20. LARGE DESKTOP SCREENS
+========================================================== */
+
+@media (min-width: 1600px) {
+
+    .activities-collection .container {
+
+        max-width: 1500px;
+
+    }
+
+    .activities-grid {
+
+        gap: 40px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   21. LAPTOP RESPONSIVENESS
+========================================================== */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .activities-hero h1 {
+
+        font-size: 49px;
+
+    }
+
+    .activities-hero-visual {
+
+        min-height: 500px;
+
+    }
+
+    .activities-grid {
+
+        gap: 24px;
+
+    }
+
+    .activity-content {
+
+        padding: 25px;
+
+    }
+
+    .activity-filter {
+
+        padding: 11px 14px;
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   22. TABLET RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .activities-hero-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 35px;
+
+    }
+
+    .activities-hero-copy {
+
+        padding-right: 0;
+
+    }
+
+    .activities-hero h1 {
+
+        font-size: clamp(44px, 7vw, 70px);
+
+    }
+
+    .activities-hero-visual {
+
+        min-height: 430px;
+
+        border-radius: 16px;
+
+    }
+
+    .activities-hero-fade {
+
+        display: none;
+
+    }
+
+    .activities-intro-inner {
+
+        grid-template-columns:
+
+            auto
+
+            minmax(0, 1fr);
+
+        gap: 25px;
+
+    }
+
+    .activities-intro-number {
+
+        padding-right: 25px;
+
+    }
+
+    .activities-intro-icon {
+
+        display: none;
+
+    }
+
+    .activities-section-heading {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+
+    }
+
+    .activities-section-heading > p {
+
+        max-width: 650px;
+
+    }
+
+    .activities-grid {
+
+        gap: 22px;
+
+    }
+
+    .activity-content {
+
+        padding: 23px;
+
+    }
+
+    .activity-title {
+
+        font-size: 26px;
+
+    }
+
+    .activity-bottom {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+    .activities-cta-inner {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}
+
+
+/* ==========================================================
+   23. MOBILE RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .activities-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+    .activity-bottom {
+
+        flex-direction: row;
+
+        align-items: center;
+
+    }
+
+}
+
+
+@media (max-width: 575px) {
+
+    .activities-hero {
+
+        padding: 30px 0 40px;
+
+    }
+
+    .activities-wide-container {
+
+        padding-inline: 20px;
+
+    }
+
+    .activities-breadcrumb {
+
+        font-size: 11px;
+
+        gap: 8px;
+
+        margin-bottom: 22px;
+
+    }
+
+    .activities-kicker {
+
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+
+        gap: 10px;
+
+    }
+
+    .activities-kicker-line::after {
+
+        width: 25px;
+
+    }
+
+    .activities-hero h1 {
+
+        font-size: clamp(36px, 10vw, 50px);
+
+        line-height: 1.12;
+
+    }
+
+    .activities-hero-copy > p {
+
+        font-size: 15px;
+
+    }
+
+    .activities-hero-actions {
+
+        gap: 16px;
+
+    }
+
+    .activities-button {
+
+        width: 100%;
+
+    }
+
+    .activities-hero-visual {
+
+        min-height: 300px;
+
+        border-radius: 12px;
+
+    }
+
+    .activities-image-caption {
+
+        right: 12px;
+
+        bottom: 12px;
+
+        padding: 12px;
+
+        max-width: calc(100% - 24px);
+
+        gap: 10px;
+
+    }
+
+    .activities-image-caption strong {
+
+        font-size: 9px;
+
+    }
+
+    .activities-image-caption span {
+
+        font-size: 9px;
+
+    }
+
+    .activities-image-caption > i {
+
+        font-size: 21px;
+
+    }
+
+    .activities-intro-strip {
+
+        padding: 25px 0;
+
+    }
+
+    .activities-intro-inner {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 20px;
+
+    }
+
+    .activities-intro-number {
+
+        padding-right: 0;
+
+        padding-bottom: 20px;
+
+        border-right: 0;
+
+        border-bottom: 1px solid var(--act-border);
+
+    }
+
+    .activities-intro-number strong {
+
+        font-size: 52px;
+
+    }
+
+    .activities-intro-inner > p {
+
+        font-size: 14px;
+
+    }
+
+    .activities-collection {
+
+        padding: 45px 0;
+
+    }
+
+    .activities-section-heading {
+
+        margin-bottom: 25px;
+
+    }
+
+    .activities-section-heading h2,
+
+    .activities-cta h2 {
+
+        font-size: 33px;
+
+    }
+
+    .activities-section-heading > p {
+
+        font-size: 14px;
+
+    }
+
+
+    /* Horizontally Scrollable Filters */
+
+    .activities-filter-bar {
+
+        flex-wrap: nowrap;
+
+        overflow-x: auto;
+
+        gap: 8px;
+
+        padding: 13px 0;
+
+        scrollbar-width: thin;
+
+    }
+
+    .activity-filter {
+
+        flex-shrink: 0;
+
+        padding: 10px 15px;
+
+        font-size: 12px;
+
+    }
+
+    .activities-results-label {
+
+        display: none;
+
+    }
+
+    .activities-grid {
+
+        gap: 24px;
+
+    }
+
+    .activity-image-wrap {
+
+        aspect-ratio: 4 / 3;
+
+    }
+
+    .activity-image-number {
+
+        top: 12px;
+
+        left: 12px;
+
+        width: 40px;
+
+        height: 40px;
+
+        font-size: 16px;
+
+    }
+
+    .activity-image-icon {
+
+        width: 50px;
+
+        height: 50px;
+
+        right: 15px;
+
+        font-size: 23px;
+
+    }
+
+    .activity-content {
+
+        padding: 23px 20px;
+
+    }
+
+    .activity-title {
+
+        font-size: 27px;
+
+    }
+
+    .activity-description {
+
+        font-size: 14px;
+
+    }
+
+    .activity-capabilities li {
+
+        font-size: 13px;
+
+    }
+
+    .activity-bottom {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+    .activities-process-item {
+
+        gap: 13px;
+
+        padding: 20px 15px;
+
+    }
+
+    .activities-process-icon {
+
+        width: 44px;
+
+        height: 44px;
+
+        font-size: 20px;
+
+    }
+
+    .activities-process-item h3 {
+
+        font-size: 17px;
+
+    }
+
+    .activities-process-item p {
+
+        font-size: 13px;
+
+    }
+
+    .activities-cta-inner {
+
+        gap: 25px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   24. REDUCED MOTION ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .activities-page *,
+
+    .activities-page *::before,
+
+    .activities-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+    .activity-card:hover,
+
+    .activities-button:hover,
+
+    .activities-process-item:hover,
+
+    .activity-card:hover .activity-image-wrap img,
+
+    .activities-hero-visual:hover .activities-hero-image {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* ==========================================================
+   END OF FIELD OF ACTIVITIES STYLESHEET
+========================================================== */

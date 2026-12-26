@@ -1,0 +1,33 @@
+THE SPATIO — MD Profile & Experience Visuals Update
+==================================================
+
+USE
+1. Extract the full ZIP.
+2. Open the spatio folder as your website root in VS Code.
+3. Run Live Server and open about.html or experience.html.
+4. On About Us, find the leadership section and click Next to display Murad Ali Kisana.
+   The existing CEO profile is kept as the initial slide.
+
+CHANGED ORIGINAL FILES
+- about.html: biography container supports multiple paragraphs and quotations
+- about.css: responsive MD-only profile styling
+- about.js: supplied complete MD text and local portrait reference
+- experience.html: seven local HD images and updated accessible descriptions
+- experience.css: image positioning and illustrative visual disclosure
+
+NEW LOCAL ASSETS
+- assets/team/murad-ali-kisana.webp (original supplied portrait)
+- assets/experience/hero-hd.webp
+- assets/experience/mapping-hd.webp
+- assets/experience/renewable-hd.webp
+- assets/experience/geotechnics-hd.webp
+- assets/experience/cadastre-hd.webp
+- assets/experience/hydrology-hd.webp
+- assets/experience/land-hd.webp
+
+All other original site files are preserved. Existing Bootstrap/font CDN
+dependencies and external links are retained. The new Experience visuals
+are AI-generated illustrations, not photographs of actual company projects.
+All original project counts were retained as supplied.
+The CEO's original missing portrait and other existing missing assets were
+not replaced because authentic files were not provided.

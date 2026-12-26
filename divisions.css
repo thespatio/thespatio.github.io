@@ -1,0 +1,1867 @@
+
+/* ==========================================================
+   THE SPATIO
+   PREMIUM DIVISIONS PAGE
+   MAKE-INSPIRED CORPORATE DESIGN
+========================================================== */
+
+
+/* ==========================================================
+   01. BRAND VARIABLES
+========================================================== */
+
+.divisions-page {
+
+    --div-dark: #25264b;
+    --div-purple: #4c4a89;
+    --div-red: #c63d50;
+    --div-red-dark: #a93245;
+    --div-white: #ffffff;
+    --div-soft: #f7f7fb;
+    --div-muted: #686d7d;
+    --div-border: #dedfea;
+
+    --div-shadow:
+        0 20px 50px rgba(37, 38, 75, 0.10);
+
+    font-family: "DM Sans", Arial, sans-serif;
+
+    color: var(--div-dark);
+
+    background: var(--div-white);
+
+}
+
+
+.divisions-page [hidden] {
+
+    display: none !important;
+
+}
+
+
+.divisions-page a {
+
+    text-decoration: none;
+
+}
+
+
+/* ==========================================================
+   02. ACTIVE NAVIGATION
+========================================================== */
+
+.divisions-site .divisions-business-active {
+
+    position: relative;
+
+    color: #4c4a89 !important;
+
+    background: transparent;
+
+    border: 0;
+
+}
+
+
+.divisions-site .divisions-business-active::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    height: 3px;
+
+    background: #c63d50;
+
+}
+
+
+.divisions-site .divisions-current-link {
+
+    background: #f0f0f8;
+
+    color: #4c4a89;
+
+    font-weight: 700;
+
+}
+
+
+/* ==========================================================
+   03. COMMON TYPOGRAPHY
+========================================================== */
+
+.divisions-wide-container {
+
+    width: 100%;
+
+    max-width: 1680px;
+
+    padding-inline: clamp(24px, 4.5vw, 80px);
+
+}
+
+
+.divisions-kicker {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 22px;
+
+    color: var(--div-red-dark);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    line-height: 1.6;
+
+    text-transform: uppercase;
+
+}
+
+
+.divisions-kicker::after {
+
+    content: "";
+
+    width: 42px;
+
+    height: 1px;
+
+    flex-shrink: 0;
+
+    background: var(--div-red);
+
+}
+
+
+/* ==========================================================
+   04. PREMIUM HERO SECTION
+========================================================== */
+
+.divisions-hero {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    padding: clamp(40px, 5.5vw, 90px) 0;
+
+    background: var(--div-soft);
+
+}
+
+
+.divisions-hero-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background-image:
+
+        repeating-radial-gradient(
+
+            ellipse at 100% 50%,
+
+            transparent 0,
+
+            transparent 29px,
+
+            rgba(76, 74, 137, 0.045) 30px,
+
+            transparent 31px
+
+        );
+
+}
+
+
+.divisions-hero-grid {
+
+    display: grid;
+
+    grid-template-columns:
+
+        minmax(0, 0.9fr)
+
+        minmax(0, 1.2fr);
+
+    gap: 0;
+
+    align-items: center;
+
+}
+
+
+.divisions-hero-copy {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-width: 0;
+
+    padding-right: clamp(25px, 3.5vw, 60px);
+
+}
+
+
+/* Breadcrumb */
+
+.divisions-breadcrumb {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 30px;
+
+    color: var(--div-muted);
+
+    font-size: 13px;
+
+}
+
+
+.divisions-breadcrumb a {
+
+    color: var(--div-purple);
+
+    font-weight: 600;
+
+}
+
+
+.divisions-breadcrumb a:hover {
+
+    color: var(--div-red);
+
+}
+
+
+.divisions-breadcrumb i {
+
+    font-size: 9px;
+
+}
+
+
+/* Main Heading */
+
+.divisions-hero h1 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(43px, 4.5vw, 80px);
+
+    font-weight: 600;
+
+    letter-spacing: -0.055em;
+
+    line-height: 1.10;
+
+    color: var(--div-dark);
+
+    margin-bottom: 22px;
+
+}
+
+
+.divisions-hero h1 span {
+
+    display: block;
+
+    color: var(--div-purple);
+
+    font-weight: 800;
+
+    margin-top: 5px;
+
+}
+
+
+.divisions-accent-line {
+
+    width: 60px;
+
+    height: 4px;
+
+    border-radius: 3px;
+
+    background: var(--div-red);
+
+    margin-bottom: 28px;
+
+}
+
+
+.divisions-hero-copy p {
+
+    max-width: 540px;
+
+    color: var(--div-muted);
+
+    font-size: clamp(16px, 1.3vw, 19px);
+
+    line-height: 1.9;
+
+    margin-bottom: 32px;
+
+}
+
+
+/* ==========================================================
+   05. PRIMARY BUTTON
+========================================================== */
+
+.divisions-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    min-height: 60px;
+
+    padding: 14px 18px 14px 24px;
+
+    border: 0;
+
+    border-radius: 4px;
+
+    background: var(--div-purple);
+
+    color: var(--div-white);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition:
+
+        background 0.3s ease,
+
+        transform 0.3s ease,
+
+        box-shadow 0.3s ease;
+
+}
+
+
+.divisions-button > span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 35px;
+
+    height: 35px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--div-white);
+
+    color: var(--div-purple);
+
+    transition:
+
+        color 0.3s ease,
+
+        background 0.3s ease;
+
+}
+
+
+.divisions-button:hover {
+
+    transform: translateY(-3px);
+
+    background: var(--div-dark);
+
+    color: var(--div-white);
+
+    box-shadow: var(--div-shadow);
+
+}
+
+
+.divisions-button:hover > span {
+
+    color: var(--div-white);
+
+    background: var(--div-red);
+
+}
+
+
+/* ==========================================================
+   06. HERO IMAGE AND GRAPHICS
+========================================================== */
+
+.divisions-hero-visual {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    min-height: clamp(500px, 39vw, 700px);
+
+    border-radius: 0 24px 24px 0;
+
+    background: #e5e5f0;
+
+}
+
+
+.divisions-hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    display: block;
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.divisions-hero-visual:hover .divisions-hero-image {
+
+    transform: scale(1.025);
+
+}
+
+
+.divisions-hero-fade {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    background: linear-gradient(
+
+        90deg,
+
+        #f7f7fb 0%,
+
+        rgba(247, 247, 251, 0.92) 5%,
+
+        rgba(247, 247, 251, 0.5) 16%,
+
+        transparent 36%
+
+    );
+
+}
+
+
+/* Hero Caption */
+
+.divisions-hero-caption {
+
+    position: absolute;
+
+    z-index: 2;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 18px 22px;
+
+    max-width: calc(100% - 50px);
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-left: 4px solid var(--div-red);
+
+    box-shadow: var(--div-shadow);
+
+}
+
+
+.divisions-hero-caption > i {
+
+    color: var(--div-purple);
+
+    font-size: 28px;
+
+}
+
+
+.divisions-hero-caption span {
+
+    display: block;
+
+    color: var(--div-muted);
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+}
+
+
+.divisions-hero-caption strong {
+
+    display: block;
+
+    margin-top: 6px;
+
+    color: var(--div-dark);
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ==========================================================
+   07. INTRODUCTION STRIP
+========================================================== */
+
+.divisions-introduction {
+
+    padding: 35px 0;
+
+    background: var(--div-white);
+
+    border-top: 1px solid var(--div-border);
+
+    border-bottom: 1px solid var(--div-border);
+
+}
+
+
+.divisions-intro-grid {
+
+    display: grid;
+
+    grid-template-columns:
+
+        auto
+
+        minmax(0, 1fr)
+
+        auto;
+
+    align-items: center;
+
+    gap: 45px;
+
+}
+
+
+.divisions-stat {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding-right: 40px;
+
+    border-right: 1px solid var(--div-border);
+
+}
+
+
+.divisions-stat strong {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: 70px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: -4px;
+
+    color: var(--div-purple);
+
+}
+
+
+.divisions-stat span {
+
+    color: var(--div-dark);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 1.6;
+
+}
+
+
+.divisions-intro-text p {
+
+    max-width: 750px;
+
+    margin: 0;
+
+    color: var(--div-muted);
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+}
+
+
+.divisions-intro-icon {
+
+    color: var(--div-purple);
+
+    font-size: 45px;
+
+    opacity: 0.75;
+
+}
+
+
+/* ==========================================================
+   08. DIVISIONS COLLECTION
+========================================================== */
+
+.divisions-collection {
+
+    padding: clamp(65px, 7vw, 110px) 0;
+
+    scroll-margin-top: 110px;
+
+}
+
+
+.divisions-section-heading {
+
+    max-width: 850px;
+
+    margin-bottom: 45px;
+
+}
+
+
+.divisions-section-heading h2 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(34px, 4vw, 58px);
+
+    font-weight: 700;
+
+    letter-spacing: -0.045em;
+
+    line-height: 1.15;
+
+    color: var(--div-dark);
+
+    margin-bottom: 20px;
+
+}
+
+
+.divisions-section-heading p {
+
+    max-width: 650px;
+
+    color: var(--div-muted);
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================================
+   09. PREMIUM DIVISION GRID
+========================================================== */
+
+.divisions-grid {
+
+    display: grid;
+
+    grid-template-columns:
+
+        repeat(2, minmax(0, 1fr));
+
+    align-items: start;
+
+    gap: 35px;
+
+}
+
+
+.division-card {
+
+    position: relative;
+
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    overflow: hidden;
+
+    border: 1px solid var(--div-border);
+
+    border-radius: 6px;
+
+    background: var(--div-white);
+
+    scroll-margin-top: 110px;
+
+    transition:
+
+        box-shadow 0.35s ease,
+
+        border-color 0.35s ease;
+
+}
+
+
+.division-card:hover {
+
+    border-color: rgba(76, 74, 137, 0.35);
+
+    box-shadow: var(--div-shadow);
+
+}
+
+
+/* ==========================================================
+   10. DIVISION PHOTOGRAPHS
+========================================================== */
+
+.division-visual {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    overflow: hidden;
+
+    background: #e5e5f0;
+
+}
+
+
+.division-visual img {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.division-card:hover .division-visual img {
+
+    transform: scale(1.055);
+
+}
+
+
+/* Missing Image Placeholder */
+
+.division-image-placeholder {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #9292b2;
+
+    background: linear-gradient(
+
+        135deg,
+
+        #e0e0ed,
+
+        #f4f4fa
+
+    );
+
+}
+
+
+.division-image-placeholder i {
+
+    font-size: 85px;
+
+}
+
+
+/* ==========================================================
+   11. IMAGE NUMBER AND TECHNICAL ICON
+========================================================== */
+
+.division-number {
+
+    position: absolute;
+
+    z-index: 2;
+
+    top: 22px;
+
+    left: 22px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 50px;
+
+    height: 50px;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-bottom: 3px solid var(--div-red);
+
+    color: var(--div-purple);
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: 20px;
+
+    font-weight: 800;
+
+}
+
+
+.division-image-icon {
+
+    position: absolute;
+
+    z-index: 2;
+
+    right: 25px;
+
+    bottom: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 65px;
+
+    height: 65px;
+
+    color: var(--div-white);
+
+    background: var(--div-purple);
+
+    font-size: 30px;
+
+}
+
+
+/* ==========================================================
+   12. DIVISION TEXT CONTENT
+========================================================== */
+
+.division-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: clamp(25px, 3vw, 40px);
+
+}
+
+
+.division-category {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--div-red-dark);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.7px;
+
+    text-transform: uppercase;
+
+    line-height: 1.7;
+
+    margin-bottom: 16px;
+
+}
+
+
+.division-category::before {
+
+    content: "";
+
+    width: 24px;
+
+    height: 2px;
+
+    background: var(--div-red);
+
+    flex-shrink: 0;
+
+}
+
+
+.division-content h3 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(25px, 2.6vw, 36px);
+
+    font-weight: 800;
+
+    letter-spacing: -0.9px;
+
+    line-height: 1.22;
+
+    color: var(--div-dark);
+
+    margin-bottom: 18px;
+
+}
+
+
+.division-description {
+
+    color: var(--div-muted);
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ==========================================================
+   13. CAPABILITY TAGS
+========================================================== */
+
+.division-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.division-tags span {
+
+    padding: 8px 11px;
+
+    border: 1px solid var(--div-border);
+
+    border-radius: 3px;
+
+    background: var(--div-soft);
+
+    color: var(--div-purple);
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    font-weight: 600;
+
+}
+
+
+/* ==========================================================
+   14. EXPANDABLE DIVISION DETAILS
+========================================================== */
+
+.division-details {
+
+    margin-top: auto;
+
+    border-top: 1px solid var(--div-border);
+
+}
+
+
+.division-details summary {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 20px 0 0;
+
+    list-style: none;
+
+    cursor: pointer;
+
+    color: var(--div-purple);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+.division-details summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+.division-details summary::marker {
+
+    content: "";
+
+}
+
+
+.division-details summary i {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 36px;
+
+    height: 36px;
+
+    flex-shrink: 0;
+
+    border: 1px solid var(--div-border);
+
+    border-radius: 50%;
+
+    color: var(--div-purple);
+
+    font-size: 16px;
+
+    transition:
+
+        background 0.3s ease,
+
+        color 0.3s ease,
+
+        transform 0.3s ease;
+
+}
+
+
+.division-details summary:hover i {
+
+    background: var(--div-purple);
+
+    color: var(--div-white);
+
+}
+
+
+.division-details[open] summary i {
+
+    background: var(--div-purple);
+
+    border-color: var(--div-purple);
+
+    color: var(--div-white);
+
+    transform: rotate(45deg);
+
+}
+
+
+.division-details-body {
+
+    padding-top: 25px;
+
+    margin-top: 20px;
+
+    border-top: 1px solid var(--div-border);
+
+    animation: divisionDetailsIn 0.35s ease;
+
+}
+
+
+.division-details-body h4 {
+
+    color: var(--div-dark);
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+    margin-bottom: 18px;
+
+}
+
+
+.division-details-body ul {
+
+    display: grid;
+
+    gap: 12px;
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0 0 25px;
+
+}
+
+
+.division-details-body li {
+
+    position: relative;
+
+    color: var(--div-muted);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    padding-left: 20px;
+
+}
+
+
+.division-details-body li::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 9px;
+
+    left: 0;
+
+    width: 6px;
+
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: var(--div-red);
+
+}
+
+
+@keyframes divisionDetailsIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(8px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+   15. RELATED SERVICES LINK
+========================================================== */
+
+.division-related-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding-bottom: 7px;
+
+    border-bottom: 1px solid var(--div-red);
+
+    color: var(--div-purple);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+.division-related-link i {
+
+    transition: transform 0.25s ease;
+
+}
+
+
+.division-related-link:hover {
+
+    color: var(--div-red);
+
+}
+
+
+.division-related-link:hover i {
+
+    transform: translate(3px, -3px);
+
+}
+
+
+/* ==========================================================
+   16. SCROLL REVEAL ANIMATION
+========================================================== */
+
+.division-reveal {
+
+    transition:
+
+        opacity 0.7s ease,
+
+        transform 0.7s ease;
+
+}
+
+
+.division-reveal.division-pending {
+
+    opacity: 0;
+
+    transform: translateY(25px);
+
+}
+
+
+/* ==========================================================
+   17. ACCESSIBILITY
+========================================================== */
+
+.divisions-page a:focus-visible,
+
+.divisions-page button:focus-visible,
+
+.divisions-page summary:focus-visible {
+
+    outline: 3px solid var(--div-red);
+
+    outline-offset: 4px;
+
+}
+
+
+/* ==========================================================
+   18. LARGE DESKTOP SCREENS
+========================================================== */
+
+@media (min-width: 1600px) {
+
+    .divisions-collection .container {
+
+        max-width: 1500px;
+
+    }
+
+
+    .divisions-grid {
+
+        gap: 45px;
+
+    }
+
+
+    .division-content {
+
+        padding: 45px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   19. LAPTOP RESPONSIVENESS
+========================================================== */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .divisions-hero h1 {
+
+        font-size: 48px;
+
+    }
+
+
+    .divisions-grid {
+
+        gap: 25px;
+
+    }
+
+
+    .division-content {
+
+        padding: 25px;
+
+    }
+
+
+    .division-content h3 {
+
+        font-size: 28px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   20. TABLET RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .divisions-hero-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 35px;
+
+    }
+
+
+    .divisions-hero-copy {
+
+        padding-right: 0;
+
+    }
+
+
+    .divisions-hero h1 {
+
+        font-size: clamp(45px, 7vw, 70px);
+
+    }
+
+
+    .divisions-hero-copy p {
+
+        max-width: 700px;
+
+    }
+
+
+    .divisions-hero-visual {
+
+        min-height: 430px;
+
+        border-radius: 16px;
+
+    }
+
+
+    .divisions-hero-fade {
+
+        display: none;
+
+    }
+
+
+    .divisions-intro-grid {
+
+        grid-template-columns:
+
+            auto
+
+            minmax(0, 1fr);
+
+        gap: 25px;
+
+    }
+
+
+    .divisions-intro-icon {
+
+        display: none;
+
+    }
+
+
+    .divisions-stat {
+
+        padding-right: 25px;
+
+    }
+
+
+    .divisions-grid {
+
+        gap: 22px;
+
+    }
+
+
+    .division-content {
+
+        padding: 23px;
+
+    }
+
+
+    .division-content h3 {
+
+        font-size: 26px;
+
+    }
+
+
+    .division-category {
+
+        font-size: 9px;
+
+        letter-spacing: 1.2px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   21. MOBILE RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .divisions-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 25px;
+
+    }
+
+
+    .division-content h3 {
+
+        font-size: 30px;
+
+    }
+
+
+    .division-content {
+
+        padding: 27px;
+
+    }
+
+}
+
+
+@media (max-width: 575px) {
+
+    .divisions-hero {
+
+        padding: 30px 0 40px;
+
+    }
+
+
+    .divisions-wide-container {
+
+        padding-inline: 20px;
+
+    }
+
+
+    .divisions-breadcrumb {
+
+        font-size: 11px;
+
+        margin-bottom: 22px;
+
+        gap: 8px;
+
+    }
+
+
+    .divisions-kicker {
+
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+
+        gap: 10px;
+
+    }
+
+
+    .divisions-kicker::after {
+
+        width: 25px;
+
+    }
+
+
+    .divisions-hero h1 {
+
+        font-size: clamp(36px, 10vw, 50px);
+
+        line-height: 1.14;
+
+    }
+
+
+    .divisions-hero-copy p {
+
+        font-size: 15px;
+
+        line-height: 1.8;
+
+    }
+
+
+    .divisions-button {
+
+        width: 100%;
+
+    }
+
+
+    .divisions-hero-visual {
+
+        min-height: 310px;
+
+        border-radius: 12px;
+
+    }
+
+
+    .divisions-hero-caption {
+
+        bottom: 12px;
+
+        right: 12px;
+
+        max-width: calc(100% - 24px);
+
+        padding: 12px;
+
+        gap: 10px;
+
+    }
+
+
+    .divisions-hero-caption strong {
+
+        font-size: 9px;
+
+    }
+
+
+    .divisions-hero-caption span {
+
+        font-size: 8px;
+
+    }
+
+
+    .divisions-hero-caption i {
+
+        font-size: 22px;
+
+    }
+
+
+    .divisions-introduction {
+
+        padding: 25px 0;
+
+    }
+
+
+    .divisions-intro-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 20px;
+
+    }
+
+
+    .divisions-stat {
+
+        padding: 0 0 20px;
+
+        border-right: 0;
+
+        border-bottom: 1px solid var(--div-border);
+
+    }
+
+
+    .divisions-stat strong {
+
+        font-size: 55px;
+
+    }
+
+
+    .divisions-intro-text p {
+
+        font-size: 14px;
+
+    }
+
+
+    .divisions-collection {
+
+        padding: 45px 0;
+
+    }
+
+
+    .divisions-section-heading {
+
+        margin-bottom: 28px;
+
+    }
+
+
+    .divisions-section-heading h2 {
+
+        font-size: 35px;
+
+    }
+
+
+    .divisions-section-heading p {
+
+        font-size: 15px;
+
+    }
+
+
+    .division-visual {
+
+        aspect-ratio: 4 / 3;
+
+    }
+
+
+    .division-number {
+
+        top: 12px;
+
+        left: 12px;
+
+        width: 42px;
+
+        height: 42px;
+
+        font-size: 17px;
+
+    }
+
+
+    .division-image-icon {
+
+        right: 15px;
+
+        width: 50px;
+
+        height: 50px;
+
+        font-size: 23px;
+
+    }
+
+
+    .division-content {
+
+        padding: 23px 20px;
+
+    }
+
+
+    .division-content h3 {
+
+        font-size: 27px;
+
+    }
+
+
+    .division-description {
+
+        font-size: 14px;
+
+    }
+
+
+    .division-details-body li {
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   22. REDUCED MOTION ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .divisions-page *,
+
+    .divisions-page *::before,
+
+    .divisions-page *::after {
+
+        transition: none !important;
+
+        animation: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+
+    .division-reveal.division-pending {
+
+        opacity: 1;
+
+        transform: none;
+
+    }
+
+
+    .division-card:hover .division-visual img,
+
+    .divisions-hero-visual:hover .divisions-hero-image,
+
+    .divisions-button:hover {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* ==========================================================
+   END OF THE SPATIO DIVISIONS STYLESHEET
+========================================================== */

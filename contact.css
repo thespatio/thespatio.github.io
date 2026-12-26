@@ -1,0 +1,2369 @@
+
+/* ==========================================================
+   THE SPATIO
+   PREMIUM CONTACT PAGE STYLESHEET
+   HTML5 | CSS3 | BOOTSTRAP 5
+========================================================== */
+
+
+/* ==========================================================
+   01. BRAND COLOUR VARIABLES
+========================================================== */
+
+.contact-page {
+
+    --contact-dark: #25264b;
+
+    --contact-purple: #4c4a89;
+
+    --contact-purple-light: #7876b0;
+
+    --contact-red: #c63d50;
+
+    --contact-red-dark: #a93245;
+
+    --contact-soft: #f4f4f9;
+
+    --contact-background: #f7f7fb;
+
+    --contact-white: #ffffff;
+
+    --contact-text: #252840;
+
+    --contact-muted: #686d7d;
+
+    --contact-border: #e2e3ed;
+
+    --contact-shadow:
+        0 20px 60px rgba(37, 38, 75, 0.09);
+
+    font-family: "DM Sans", Arial, sans-serif;
+
+    color: var(--contact-text);
+
+    background-color: var(--contact-white);
+
+}
+
+
+/* ==========================================================
+   02. ACTIVE NAVIGATION LINK
+========================================================== */
+
+.navbar .nav-link[aria-current="page"] {
+
+    position: relative;
+
+    color: #4c4a89 !important;
+
+    box-shadow: none;
+
+}
+
+
+.navbar .nav-link[aria-current="page"]::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    height: 3px;
+
+    background-color: #c63d50;
+
+}
+
+
+/* ==========================================================
+   03. PREMIUM CONTACT HERO
+========================================================== */
+
+.contact-hero {
+
+    position: relative;
+
+    padding: clamp(40px, 5.5vw, 95px) 0;
+
+    background-color: var(--contact-background);
+
+    overflow: hidden;
+
+}
+
+
+/* Hero Container */
+
+.contact-hero-container {
+
+    width: 100%;
+
+    max-width: 1680px;
+
+    padding-left: clamp(24px, 4.5vw, 85px);
+
+    padding-right: clamp(24px, 4.5vw, 85px);
+
+}
+
+
+/* Main Hero Grid */
+
+.contact-hero-shell {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.85fr)
+        minmax(0, 1.4fr);
+
+    align-items: center;
+
+    gap: 0;
+
+    min-height: 560px;
+
+}
+
+
+/* ==========================================================
+   04. HERO LEFT CONTENT
+========================================================== */
+
+.contact-hero-copy {
+
+    position: relative;
+
+    z-index: 3;
+
+    padding-top: 20px;
+
+    padding-bottom: 20px;
+
+    padding-right: clamp(20px, 3vw, 50px);
+
+}
+
+
+/* Breadcrumb Navigation */
+
+.contact-breadcrumb {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 28px;
+
+    font-size: 13px;
+
+    color: var(--contact-muted);
+
+}
+
+
+.contact-breadcrumb a {
+
+    color: var(--contact-purple);
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+
+}
+
+
+.contact-breadcrumb a:hover {
+
+    color: var(--contact-red);
+
+}
+
+
+.contact-breadcrumb i {
+
+    font-size: 9px;
+
+}
+
+
+/* Section Kicker */
+
+.contact-kicker {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 17px;
+
+    color: var(--contact-purple);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    line-height: 1.6;
+
+    text-transform: uppercase;
+
+}
+
+
+.contact-hero-kicker {
+
+    color: var(--contact-red-dark);
+
+    letter-spacing: 2.5px;
+
+    margin-bottom: 26px;
+
+}
+
+
+.contact-hero-kicker::after {
+
+    content: "";
+
+    display: inline-block;
+
+    width: 48px;
+
+    height: 1px;
+
+    background-color: var(--contact-red);
+
+}
+
+
+/* Main Heading */
+
+.contact-hero h1 {
+
+    position: relative;
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(48px, 5.5vw, 96px);
+
+    line-height: 1.04;
+
+    font-weight: 600;
+
+    letter-spacing: -0.065em;
+
+    color: var(--contact-dark);
+
+    margin-top: 0;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* Highlighted Heading Word */
+
+.contact-heading-accent {
+
+    display: inline-block;
+
+    position: relative;
+
+    color: var(--contact-purple);
+
+    font-weight: 800;
+
+}
+
+
+.contact-heading-accent::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 2px;
+
+    bottom: -8px;
+
+    width: 60px;
+
+    height: 4px;
+
+    background-color: var(--contact-red);
+
+    border-radius: 2px;
+
+}
+
+
+/* Hero Description */
+
+.contact-hero-copy p {
+
+    max-width: 500px;
+
+    margin-top: 36px;
+
+    margin-bottom: 32px;
+
+    font-size: clamp(16px, 1.3vw, 20px);
+
+    line-height: 1.85;
+
+    color: var(--contact-muted);
+
+}
+
+
+/* ==========================================================
+   05. HERO ACTION BUTTONS
+========================================================== */
+
+.contact-hero-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 24px;
+
+}
+
+
+/* Primary Button */
+
+.contact-cta {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 24px;
+
+    min-height: 60px;
+
+    padding: 13px 20px 13px 24px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background-color: var(--contact-purple);
+
+    color: var(--contact-white);
+
+    font-family: "DM Sans", Arial, sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.contact-cta-primary {
+
+    min-width: 205px;
+
+    box-shadow:
+        0 12px 28px rgba(76, 74, 137, 0.18);
+
+}
+
+
+.contact-cta:hover {
+
+    background-color: var(--contact-dark);
+
+    color: var(--contact-white);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 18px 34px rgba(37, 38, 75, 0.20);
+
+}
+
+
+/* Circular Arrow Icon */
+
+.contact-button-icon {
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background-color: var(--contact-white);
+
+    color: var(--contact-purple);
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 15px;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+
+.contact-cta:hover .contact-button-icon {
+
+    background-color: var(--contact-red);
+
+    color: var(--contact-white);
+
+    transform: rotate(-15deg);
+
+}
+
+
+/* Secondary Location Link */
+
+.contact-location-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    width: fit-content;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid var(--contact-red);
+
+    color: var(--contact-dark);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+
+}
+
+
+.contact-location-link i {
+
+    font-size: 12px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.contact-location-link:hover {
+
+    color: var(--contact-red);
+
+}
+
+
+.contact-location-link:hover i {
+
+    transform: translate(3px, -3px);
+
+}
+
+
+/* ==========================================================
+   06. ACTUAL HEAD OFFICE IMAGE
+========================================================== */
+
+.contact-hero-visual {
+
+    position: relative;
+
+    align-self: stretch;
+
+    min-width: 0;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+/* Office Image Wrapper */
+
+.contact-hero-image-wrap {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: clamp(520px, 39vw, 740px);
+
+    border-radius: 0 24px 24px 0;
+
+    overflow: hidden;
+
+    background-color: #e7e7ef;
+
+    isolation: isolate;
+
+}
+
+
+/* ==========================================================
+   HIGH RESOLUTION OFFICE PHOTOGRAPH
+
+   The original office colours are preserved.
+   No blur, dark overlay or artificial sharpening is applied.
+========================================================== */
+
+.contact-hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center center;
+
+    display: block;
+
+    filter: none;
+
+    transition: transform 0.9s ease;
+
+}
+
+
+/* Subtle Hover Zoom */
+
+.contact-hero-image-wrap:hover .contact-hero-image {
+
+    transform: scale(1.025);
+
+}
+
+
+/* ==========================================================
+   07. SMOOTH IMAGE BLENDING
+
+   MAKE-inspired visual composition adapted to
+   THE SPATIO brand colours.
+========================================================== */
+
+.contact-image-gradient {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #f7f7fb 0%,
+            rgba(247, 247, 251, 0.95) 4%,
+            rgba(247, 247, 251, 0.72) 10%,
+            rgba(247, 247, 251, 0.30) 19%,
+            rgba(247, 247, 251, 0) 32%
+        );
+
+}
+
+
+/* ==========================================================
+   08. HEAD OFFICE IMAGE CAPTION
+========================================================== */
+
+.contact-image-caption {
+
+    position: absolute;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    max-width: calc(100% - 50px);
+
+    padding: 18px 22px;
+
+    background-color: rgba(255, 255, 255, 0.96);
+
+    border-left: 4px solid var(--contact-red);
+
+    box-shadow:
+        0 15px 30px rgba(0, 0, 0, 0.10);
+
+    backdrop-filter: blur(12px);
+
+}
+
+
+.contact-caption-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border: 1px solid var(--contact-border);
+
+    color: var(--contact-purple);
+
+    font-size: 21px;
+
+}
+
+
+.contact-image-caption span {
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--contact-muted);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+}
+
+
+.contact-image-caption strong {
+
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    line-height: 1.6;
+
+    letter-spacing: 1px;
+
+    color: var(--contact-dark);
+
+}
+
+
+/* ==========================================================
+   09. QUICK CONTACT STRIP
+========================================================== */
+
+.contact-quick-section {
+
+    position: relative;
+
+    padding: 30px 0;
+
+    border-top: 1px solid var(--contact-border);
+
+    border-bottom: 1px solid var(--contact-border);
+
+    background-color: var(--contact-white);
+
+}
+
+
+.contact-quick-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+}
+
+
+.contact-quick-item {
+
+    min-width: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 10px 24px;
+
+    color: var(--contact-dark);
+
+    text-decoration: none;
+
+    border-right: 1px solid var(--contact-border);
+
+    transition: color 0.3s ease;
+
+}
+
+
+.contact-quick-item:first-child {
+
+    padding-left: 0;
+
+}
+
+
+.contact-quick-item:last-child {
+
+    border-right: none;
+
+    padding-right: 0;
+
+}
+
+
+/* Quick Contact Icons */
+
+.contact-quick-icon {
+
+    width: 52px;
+
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background-color: var(--contact-soft);
+
+    color: var(--contact-purple);
+
+    font-size: 21px;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+
+}
+
+
+.contact-quick-item:hover .contact-quick-icon {
+
+    background-color: var(--contact-purple);
+
+    color: var(--contact-white);
+
+}
+
+
+.contact-quick-text {
+
+    min-width: 0;
+
+    flex: 1;
+
+}
+
+
+.contact-quick-text span {
+
+    display: block;
+
+    font-size: 12px;
+
+    color: var(--contact-muted);
+
+    margin-bottom: 5px;
+
+}
+
+
+.contact-quick-text strong {
+
+    display: block;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+.contact-quick-arrow {
+
+    flex-shrink: 0;
+
+    color: var(--contact-red);
+
+    font-size: 14px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.contact-quick-item:hover .contact-quick-arrow {
+
+    transform: translate(3px, -3px);
+
+}
+
+
+/* ==========================================================
+   10. GENERAL CONTACT SECTIONS
+========================================================== */
+
+.contact-section {
+
+    padding: clamp(60px, 7vw, 110px) 0;
+
+}
+
+
+.contact-section-heading {
+
+    max-width: 820px;
+
+    margin-bottom: 42px;
+
+}
+
+
+.contact-section h2,
+.contact-map-heading h2 {
+
+    margin-top: 0;
+
+    margin-bottom: 18px;
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    color: var(--contact-dark);
+
+    font-size: clamp(32px, 3.6vw, 52px);
+
+    font-weight: 700;
+
+    letter-spacing: -0.045em;
+
+    line-height: 1.18;
+
+}
+
+
+.contact-lead {
+
+    color: var(--contact-muted);
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================================
+   11. CONTACT INFORMATION PANEL
+========================================================== */
+
+.contact-info {
+
+    position: relative;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    height: 100%;
+
+    padding: clamp(28px, 3.5vw, 48px);
+
+    border-radius: 20px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #25264b 0%,
+            #353763 60%,
+            #4c4a89 100%
+        );
+
+    color: var(--contact-white);
+
+    box-shadow: var(--contact-shadow);
+
+}
+
+
+/* Geospatial Pattern */
+
+.contact-info-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background-image:
+
+        repeating-radial-gradient(
+            ellipse at 100% 0%,
+            transparent 0px,
+            transparent 24px,
+            rgba(255, 255, 255, 0.055) 25px,
+            transparent 26px
+        );
+
+}
+
+
+.contact-info-content {
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+.contact-info .contact-kicker {
+
+    color: #ffb1ba;
+
+    margin-bottom: 18px;
+
+}
+
+
+.contact-info h3 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(30px, 3.1vw, 44px);
+
+    font-weight: 700;
+
+    line-height: 1.15;
+
+    letter-spacing: -1.3px;
+
+    color: var(--contact-white);
+
+    margin-bottom: 20px;
+
+}
+
+
+.contact-info-intro {
+
+    color: #d5d7ea;
+
+    font-size: 15px;
+
+    line-height: 1.85;
+
+    margin-bottom: 32px;
+
+}
+
+
+/* ==========================================================
+   12. CONTACT DETAILS
+========================================================== */
+
+.contact-detail {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 16px;
+
+    padding: 23px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+}
+
+
+.contact-detail-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 42px;
+
+    height: 42px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background-color: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    color: #ffb1ba;
+
+    font-size: 18px;
+
+}
+
+
+.contact-detail > div:last-child {
+
+    min-width: 0;
+
+}
+
+
+.contact-detail strong {
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: var(--contact-white);
+
+}
+
+
+.contact-detail a {
+
+    display: block;
+
+    color: #d9dbeb;
+
+    font-size: 14px;
+
+    line-height: 1.75;
+
+    overflow-wrap: anywhere;
+
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+
+}
+
+
+.contact-detail a:hover {
+
+    color: var(--contact-white);
+
+    text-decoration: underline;
+
+}
+
+
+/* ==========================================================
+   13. SOCIAL MEDIA ICONS
+========================================================== */
+
+.contact-social {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+}
+
+
+.contact-social a {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 43px;
+
+    height: 43px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    color: var(--contact-white);
+
+    font-size: 16px;
+
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+
+.contact-social a:hover {
+
+    background-color: var(--contact-red-dark);
+
+    border-color: var(--contact-red-dark);
+
+    transform: translateY(-4px);
+
+}
+
+
+/* ==========================================================
+   14. PROJECT ENQUIRY FORM
+========================================================== */
+
+.contact-form {
+
+    height: 100%;
+
+    padding: clamp(25px, 3.5vw, 48px);
+
+    border: 1px solid var(--contact-border);
+
+    border-radius: 20px;
+
+    background-color: var(--contact-white);
+
+    box-shadow: var(--contact-shadow);
+
+}
+
+
+.contact-form-header {
+
+    margin-bottom: 30px;
+
+}
+
+
+.contact-form h3 {
+
+    color: var(--contact-dark);
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(27px, 3vw, 36px);
+
+    font-weight: 700;
+
+    letter-spacing: -1px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.contact-form-header .contact-lead {
+
+    font-size: 14px;
+
+}
+
+
+/* Form Labels */
+
+.contact-form label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: var(--contact-dark);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+/* Input Fields */
+
+.contact-form .form-control,
+.contact-form .form-select {
+
+    min-height: 55px;
+
+    padding: 14px 16px;
+
+    background-color: #f8f8fc;
+
+    border: 1px solid #dedfea;
+
+    border-radius: 7px;
+
+    color: var(--contact-text);
+
+    font-family: "DM Sans", Arial, sans-serif;
+
+    font-size: 14px;
+
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+.contact-form .form-select {
+
+    padding-right: 38px;
+
+}
+
+
+/* Placeholder Styling */
+
+.contact-form .form-control::placeholder {
+
+    color: #848898;
+
+    opacity: 1;
+
+}
+
+
+/* Focus Effect */
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+
+    background-color: var(--contact-white);
+
+    border-color: var(--contact-purple);
+
+    box-shadow:
+        0 0 0 4px rgba(76, 74, 137, 0.08);
+
+    outline: none;
+
+}
+
+
+/* Project Details Textarea */
+
+.contact-form textarea.form-control {
+
+    min-height: 145px;
+
+    resize: vertical;
+
+}
+
+
+/* Submit Button */
+
+.contact-submit {
+
+    min-width: 210px;
+
+}
+
+
+/* Form Information */
+
+.contact-note {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 8px;
+
+    color: var(--contact-muted);
+
+    font-size: 12px;
+
+    line-height: 1.75;
+
+}
+
+
+.contact-note i {
+
+    margin-top: 2px;
+
+    flex-shrink: 0;
+
+    color: var(--contact-purple);
+
+}
+
+
+#contactStatus:empty {
+
+    display: none;
+
+}
+
+
+/* ==========================================================
+   15. REGIONAL OFFICE SECTION
+========================================================== */
+
+.contact-offices {
+
+    background-color: var(--contact-soft);
+
+    border-top: 1px solid var(--contact-border);
+
+    border-bottom: 1px solid var(--contact-border);
+
+}
+
+
+/* Regional Office Cards */
+
+.contact-office-card {
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    flex-direction: column;
+
+    height: 100%;
+
+    min-height: 310px;
+
+    padding: 30px;
+
+    border: 1px solid var(--contact-border);
+
+    border-top: 3px solid var(--contact-purple);
+
+    border-radius: 14px;
+
+    background-color: var(--contact-white);
+
+    box-shadow:
+        0 10px 28px rgba(37, 38, 75, 0.04);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+
+}
+
+
+.contact-office-card:hover {
+
+    transform: translateY(-7px);
+
+    border-top-color: var(--contact-red);
+
+    box-shadow:
+        0 20px 38px rgba(37, 38, 75, 0.10);
+
+}
+
+
+/* Card Header */
+
+.contact-office-top {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 24px;
+
+}
+
+
+.contact-office-icon {
+
+    width: 58px;
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background-color: var(--contact-soft);
+
+    color: var(--contact-purple);
+
+    font-size: 26px;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+
+}
+
+
+.contact-office-card:hover .contact-office-icon {
+
+    background-color: var(--contact-purple);
+
+    color: var(--contact-white);
+
+}
+
+
+.contact-office-number {
+
+    font-size: 13px;
+
+    color: #777b90;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+}
+
+
+.contact-office-card .contact-kicker {
+
+    font-size: 10px;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 9px;
+
+}
+
+
+/* Office Name */
+
+.contact-office-card h3 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: 29px;
+
+    color: var(--contact-dark);
+
+    font-weight: 800;
+
+    letter-spacing: -0.8px;
+
+    margin-bottom: 13px;
+
+}
+
+
+/* Office Address */
+
+.contact-office-card p {
+
+    color: var(--contact-muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* Directions Link */
+
+.contact-office-card a {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: auto;
+
+    padding-top: 20px;
+
+    border-top: 1px solid var(--contact-border);
+
+    color: var(--contact-purple);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+
+}
+
+
+.contact-office-card a i {
+
+    color: var(--contact-red);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.contact-office-card a:hover {
+
+    color: var(--contact-red);
+
+}
+
+
+.contact-office-card a:hover i {
+
+    transform: translate(3px, -3px);
+
+}
+
+
+/* ==========================================================
+   16. GOOGLE MAP SECTION
+========================================================== */
+
+.contact-map-section {
+
+    padding: clamp(55px, 6vw, 90px) 0;
+
+    background-color: var(--contact-white);
+
+}
+
+
+.contact-map-heading {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.contact-map-heading h2 {
+
+    margin-bottom: 0;
+
+}
+
+
+.contact-map-wrap {
+
+    overflow: hidden;
+
+    border: 1px solid var(--contact-border);
+
+    border-radius: 18px;
+
+    background-color: var(--contact-soft);
+
+    box-shadow: var(--contact-shadow);
+
+}
+
+
+.contact-map-wrap iframe {
+
+    display: block;
+
+    width: 100%;
+
+    height: 420px;
+
+    border: 0;
+
+}
+
+
+/* ==========================================================
+   17. ACCESSIBILITY
+========================================================== */
+
+.contact-page a:focus-visible,
+.contact-page button:focus-visible,
+.contact-page input:focus-visible,
+.contact-page select:focus-visible,
+.contact-page textarea:focus-visible {
+
+    outline: 3px solid var(--contact-purple);
+
+    outline-offset: 4px;
+
+}
+
+
+.contact-info a:focus-visible {
+
+    outline-color: #ffb1ba;
+
+}
+
+
+/* ==========================================================
+   18. LARGE DESKTOP SCREENS
+========================================================== */
+
+@media (min-width: 1600px) {
+
+    .contact-hero-shell {
+
+        min-height: 650px;
+
+    }
+
+
+    .contact-hero-copy {
+
+        padding-right: 60px;
+
+    }
+
+
+    .contact-hero-image-wrap {
+
+        min-height: 670px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   19. LAPTOP RESPONSIVENESS
+========================================================== */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .contact-hero-shell {
+
+        grid-template-columns:
+            minmax(0, 0.95fr)
+            minmax(0, 1.05fr);
+
+        min-height: 500px;
+
+    }
+
+
+    .contact-hero h1 {
+
+        font-size: 61px;
+
+    }
+
+
+    .contact-hero-image-wrap {
+
+        min-height: 510px;
+
+    }
+
+
+    .contact-hero-actions {
+
+        gap: 15px;
+
+    }
+
+
+    .contact-quick-item {
+
+        padding: 10px 16px;
+
+        gap: 10px;
+
+    }
+
+
+    .contact-quick-icon {
+
+        width: 44px;
+
+        height: 44px;
+
+    }
+
+
+    .contact-quick-text strong {
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   20. TABLET RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .contact-hero {
+
+        padding: 45px 0 55px;
+
+    }
+
+
+    .contact-hero-shell {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        min-height: auto;
+
+        gap: 35px;
+
+    }
+
+
+    .contact-hero-copy {
+
+        padding: 0;
+
+    }
+
+
+    .contact-hero h1 {
+
+        font-size: clamp(54px, 9vw, 80px);
+
+    }
+
+
+    .contact-hero-copy p {
+
+        max-width: 650px;
+
+    }
+
+
+    .contact-hero-image-wrap {
+
+        min-height: 440px;
+
+        border-radius: 18px;
+
+    }
+
+
+    /* Preserve the complete office view on tablets */
+
+    .contact-hero-image {
+
+        position: relative;
+
+        width: 100%;
+
+        height: auto;
+
+        aspect-ratio: 3372 / 2160;
+
+        object-fit: contain;
+
+        object-position: center;
+
+    }
+
+
+    /* Remove desktop image fade on tablets */
+
+    .contact-image-gradient {
+
+        display: none;
+
+    }
+
+
+    .contact-quick-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+
+    .contact-quick-item,
+    .contact-quick-item:first-child,
+    .contact-quick-item:last-child {
+
+        padding: 18px 0;
+
+        border-right: none;
+
+        border-bottom: 1px solid var(--contact-border);
+
+    }
+
+
+    .contact-quick-item:last-child {
+
+        border-bottom: none;
+
+    }
+
+
+    .contact-quick-text strong {
+
+        font-size: 16px;
+
+    }
+
+
+    .contact-info {
+
+        padding: 35px;
+
+    }
+
+
+    .contact-form {
+
+        padding: 35px;
+
+    }
+
+
+    .contact-office-card {
+
+        min-height: 290px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   21. MOBILE RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .contact-hero {
+
+        padding: 30px 0 40px;
+
+    }
+
+
+    .contact-hero-container {
+
+        padding-left: 22px;
+
+        padding-right: 22px;
+
+    }
+
+
+    .contact-hero-shell {
+
+        gap: 28px;
+
+    }
+
+
+    .contact-breadcrumb {
+
+        font-size: 12px;
+
+        margin-bottom: 22px;
+
+    }
+
+
+    .contact-hero-kicker {
+
+        font-size: 10px;
+
+        letter-spacing: 1.8px;
+
+        gap: 8px;
+
+        margin-bottom: 20px;
+
+    }
+
+
+    .contact-hero-kicker::after {
+
+        width: 28px;
+
+    }
+
+
+    .contact-hero h1 {
+
+        font-size: clamp(43px, 11.5vw, 66px);
+
+        line-height: 1.04;
+
+        letter-spacing: -0.055em;
+
+        margin-bottom: 20px;
+
+    }
+
+
+    .contact-heading-accent::after {
+
+        width: 42px;
+
+        height: 3px;
+
+        bottom: -6px;
+
+    }
+
+
+    .contact-hero-copy p {
+
+        margin-top: 25px;
+
+        margin-bottom: 25px;
+
+        font-size: 15px;
+
+        line-height: 1.8;
+
+    }
+
+
+    .contact-hero-actions {
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+
+    .contact-cta-primary {
+
+        width: 100%;
+
+    }
+
+
+    /* Mobile office image */
+
+    .contact-hero-image-wrap {
+
+        min-height: 0;
+
+        border-radius: 14px;
+
+        background-color: var(--contact-white);
+
+    }
+
+
+    .contact-hero-image {
+
+        position: relative;
+
+        width: 100%;
+
+        height: auto;
+
+        aspect-ratio: 3372 / 2160;
+
+        object-fit: contain;
+
+        object-position: center center;
+
+    }
+
+
+    /* Caption placed below image on mobile.
+       This prevents it from covering the office photograph. */
+
+    .contact-image-caption {
+
+        position: relative;
+
+        right: auto;
+
+        bottom: auto;
+
+        max-width: 100%;
+
+        padding: 15px 16px;
+
+        gap: 10px;
+
+        box-shadow: none;
+
+        border-top: 1px solid var(--contact-border);
+
+    }
+
+
+    .contact-caption-icon {
+
+        width: 34px;
+
+        height: 34px;
+
+        font-size: 17px;
+
+    }
+
+
+    .contact-image-caption span {
+
+        font-size: 9px;
+
+        letter-spacing: 1.6px;
+
+    }
+
+
+    .contact-image-caption strong {
+
+        font-size: 11px;
+
+        letter-spacing: 0.5px;
+
+    }
+
+
+    .contact-section {
+
+        padding: 55px 0;
+
+    }
+
+
+    .contact-section-heading {
+
+        margin-bottom: 28px;
+
+    }
+
+
+    .contact-section h2,
+    .contact-map-heading h2 {
+
+        font-size: 32px;
+
+        line-height: 1.2;
+
+    }
+
+
+    .contact-lead {
+
+        font-size: 14px;
+
+    }
+
+
+    .contact-info,
+    .contact-form {
+
+        padding: 25px;
+
+        border-radius: 14px;
+
+    }
+
+
+    .contact-info h3 {
+
+        font-size: 34px;
+
+    }
+
+
+    .contact-detail {
+
+        padding: 19px 0;
+
+        gap: 12px;
+
+    }
+
+
+    .contact-detail-icon {
+
+        width: 38px;
+
+        height: 38px;
+
+    }
+
+
+    .contact-form h3 {
+
+        font-size: 28px;
+
+    }
+
+
+    .contact-form .form-control,
+    .contact-form .form-select {
+
+        font-size: 16px;
+
+    }
+
+
+    .contact-submit {
+
+        width: 100%;
+
+    }
+
+
+    .contact-office-card {
+
+        padding: 25px;
+
+        min-height: auto;
+
+    }
+
+
+    .contact-map-heading {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 12px;
+
+    }
+
+
+    .contact-map-wrap {
+
+        border-radius: 12px;
+
+    }
+
+
+    .contact-map-wrap iframe {
+
+        height: 320px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   22. SMALL MOBILE DEVICES
+========================================================== */
+
+@media (max-width: 375px) {
+
+    .contact-hero-container {
+
+        padding-left: 18px;
+
+        padding-right: 18px;
+
+    }
+
+
+    .contact-hero h1 {
+
+        font-size: clamp(36px, 11.9vw, 43px);
+
+    }
+
+
+    .contact-hero-kicker {
+
+        letter-spacing: 1.3px;
+
+    }
+
+
+    .contact-hero-kicker::after {
+
+        width: 18px;
+
+    }
+
+
+    .contact-quick-text strong {
+
+        font-size: 14px;
+
+    }
+
+
+    .contact-quick-item {
+
+        gap: 10px;
+
+    }
+
+
+    .contact-quick-icon {
+
+        width: 42px;
+
+        height: 42px;
+
+        font-size: 18px;
+
+    }
+
+
+    .contact-info,
+    .contact-form {
+
+        padding: 20px;
+
+    }
+
+
+    .contact-image-caption {
+
+        padding: 12px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   23. REDUCED MOTION ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact-page *,
+    .contact-page *::before,
+    .contact-page *::after {
+
+        transition: none !important;
+
+        animation: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+
+    .contact-cta:hover,
+    .contact-office-card:hover,
+    .contact-social a:hover {
+
+        transform: none;
+
+    }
+
+
+    .contact-hero-image-wrap:hover .contact-hero-image {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* ==========================================================
+   END OF THE SPATIO CONTACT PAGE STYLESHEET
+========================================================== */

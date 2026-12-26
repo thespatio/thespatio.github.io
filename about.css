@@ -1,0 +1,2451 @@
+
+/* ==========================================================
+   THE SPATIO
+   PREMIUM ABOUT US PAGE
+   Bootstrap 5 | Responsive Design
+========================================================== */
+
+
+/* ==========================================================
+   01. BRAND VARIABLES
+========================================================== */
+
+.about-page {
+
+    --about-dark: #25264b;
+    --about-purple: #4c4a89;
+    --about-red: #c63d50;
+    --about-red-dark: #a93245;
+    --about-white: #ffffff;
+    --about-soft: #f7f7fb;
+    --about-muted: #686d7d;
+    --about-border: #dedfea;
+
+    --about-shadow:
+        0 20px 50px rgba(37, 38, 75, 0.09);
+
+    font-family: "DM Sans", Arial, sans-serif;
+
+    color: var(--about-dark);
+
+    background: var(--about-white);
+
+}
+
+
+/* ==========================================================
+   02. ACTIVE NAVIGATION
+========================================================== */
+
+.navbar .nav-link[aria-current="page"] {
+
+    position: relative;
+
+    color: #4c4a89 !important;
+
+}
+
+
+.navbar .nav-link[aria-current="page"]::after {
+
+    content: "";
+
+    position: absolute;
+
+    height: 3px;
+
+    bottom: 0;
+
+    left: 0;
+
+    right: 0;
+
+    background: #c63d50;
+
+}
+
+
+/* ==========================================================
+   03. COMMON SECTION STYLING
+========================================================== */
+
+.about-section {
+
+    padding: clamp(60px, 7vw, 110px) 0;
+
+}
+
+
+.about-wide-container {
+
+    max-width: 1680px;
+
+    padding-inline: clamp(22px, 4.5vw, 85px);
+
+}
+
+
+.about-kicker {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: var(--about-red-dark);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2.2px;
+
+    line-height: 1.6;
+
+    text-transform: uppercase;
+
+    margin-bottom: 18px;
+
+}
+
+
+.about-kicker-line::after {
+
+    content: "";
+
+    height: 1px;
+
+    width: 45px;
+
+    flex-shrink: 0;
+
+    background: var(--about-red);
+
+}
+
+
+.about-kicker-light {
+
+    color: #ffb1ba;
+
+}
+
+
+.about-section-title {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(32px, 3.8vw, 56px);
+
+    font-weight: 700;
+
+    line-height: 1.15;
+
+    letter-spacing: -0.045em;
+
+    color: var(--about-dark);
+
+    margin-bottom: 25px;
+
+}
+
+
+.about-paragraph {
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+    color: var(--about-muted);
+
+    margin-bottom: 18px;
+
+}
+
+
+.about-section-heading {
+
+    max-width: 850px;
+
+    margin-bottom: 45px;
+
+}
+
+
+/* ==========================================================
+   04. HERO SECTION
+========================================================== */
+
+.about-hero {
+
+    overflow: hidden;
+
+    background: var(--about-soft);
+
+    padding: clamp(40px, 5.5vw, 95px) 0;
+
+}
+
+
+.about-hero-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.9fr)
+        minmax(0, 1.3fr);
+
+    align-items: center;
+
+    gap: 0;
+
+}
+
+
+.about-hero-copy {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-width: 0;
+
+    padding-right: clamp(20px, 3vw, 50px);
+
+}
+
+
+.about-breadcrumb {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 13px;
+
+    color: var(--about-muted);
+
+    margin-bottom: 30px;
+
+}
+
+
+.about-breadcrumb a {
+
+    color: var(--about-purple);
+
+    font-weight: 600;
+
+}
+
+
+.about-breadcrumb a:hover {
+
+    color: var(--about-red);
+
+}
+
+
+.about-breadcrumb i {
+
+    font-size: 9px;
+
+}
+
+
+.about-hero h1 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(45px, 4.7vw, 86px);
+
+    font-weight: 600;
+
+    letter-spacing: -0.06em;
+
+    line-height: 1.08;
+
+    margin-bottom: 25px;
+
+}
+
+
+.about-heading-accent {
+
+    display: block;
+
+    color: var(--about-purple);
+
+    font-weight: 800;
+
+    margin-top: 4px;
+
+}
+
+
+.about-hero-copy p {
+
+    font-size: clamp(16px, 1.3vw, 20px);
+
+    line-height: 1.85;
+
+    color: var(--about-muted);
+
+    max-width: 530px;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* ==========================================================
+   05. BUTTON STYLING
+========================================================== */
+
+.about-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 22px;
+
+    min-height: 60px;
+
+    padding: 13px 18px 13px 22px;
+
+    background: var(--about-purple);
+
+    border: 0;
+
+    border-radius: 5px;
+
+    color: var(--about-white);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.about-button:hover {
+
+    background: var(--about-dark);
+
+    color: var(--about-white);
+
+    transform: translateY(-3px);
+
+    box-shadow: var(--about-shadow);
+
+}
+
+
+.about-button-icon {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--about-white);
+
+    color: var(--about-purple);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+
+}
+
+
+.about-button:hover .about-button-icon {
+
+    background: var(--about-red);
+
+    color: var(--about-white);
+
+}
+
+
+/* ==========================================================
+   06. HERO IMAGE
+========================================================== */
+
+.about-hero-visual {
+
+    position: relative;
+
+    isolation: isolate;
+
+    min-width: 0;
+
+    min-height: clamp(500px, 38vw, 700px);
+
+    border-radius: 0 24px 24px 0;
+
+    overflow: hidden;
+
+    background: #e8e8f0;
+
+}
+
+
+.about-hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.about-hero-visual:hover .about-hero-image {
+
+    transform: scale(1.025);
+
+}
+
+
+.about-hero-gradient {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    background: linear-gradient(
+        90deg,
+        #f7f7fb 0%,
+        rgba(247, 247, 251, 0.9) 5%,
+        rgba(247, 247, 251, 0.45) 16%,
+        rgba(247, 247, 251, 0) 35%
+    );
+
+}
+
+
+.about-hero-caption {
+
+    position: absolute;
+
+    bottom: 25px;
+
+    right: 25px;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    max-width: calc(100% - 50px);
+
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 18px 22px;
+
+    border-left: 4px solid var(--about-red);
+
+    box-shadow: var(--about-shadow);
+
+}
+
+
+.about-hero-caption > i {
+
+    font-size: 25px;
+
+    color: var(--about-purple);
+
+}
+
+
+.about-hero-caption span {
+
+    display: block;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: var(--about-muted);
+
+}
+
+
+.about-hero-caption strong {
+
+    display: block;
+
+    margin-top: 5px;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ==========================================================
+   07. COMPANY IMAGE AND DECORATIVE GRAPHICS
+========================================================== */
+
+.about-company-visual {
+
+    position: relative;
+
+    isolation: isolate;
+
+    margin: 20px 15px;
+
+}
+
+
+.about-company-image {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 1.1;
+
+    object-fit: cover;
+
+    border-radius: 3px;
+
+    box-shadow: var(--about-shadow);
+
+}
+
+
+.about-image-outline {
+
+    position: absolute;
+
+    top: -17px;
+
+    left: -17px;
+
+    width: 65%;
+
+    height: 75%;
+
+    border-top: 2px solid var(--about-red);
+
+    border-left: 2px solid var(--about-red);
+
+    z-index: -1;
+
+}
+
+
+.about-dot-pattern {
+
+    position: absolute;
+
+    bottom: -20px;
+
+    left: -25px;
+
+    width: 130px;
+
+    height: 130px;
+
+    background-image: radial-gradient(
+        var(--about-purple) 1.5px,
+        transparent 1.5px
+    );
+
+    background-size: 12px 12px;
+
+    opacity: 0.38;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+}
+
+
+.about-established-badge {
+
+    position: absolute;
+
+    right: -15px;
+
+    bottom: 20px;
+
+    z-index: 2;
+
+    background: var(--about-purple);
+
+    color: var(--about-white);
+
+    padding: 20px 28px;
+
+    border-bottom: 4px solid var(--about-red);
+
+    box-shadow: var(--about-shadow);
+
+}
+
+
+.about-established-badge span {
+
+    display: block;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+}
+
+
+.about-established-badge strong {
+
+    display: block;
+
+    font-size: 42px;
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+
+    line-height: 1.2;
+
+}
+
+
+/* ==========================================================
+   08. COMPANY VALUES
+========================================================== */
+
+.about-values-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    margin-top: 35px;
+
+}
+
+
+.about-value {
+
+    padding: 5px 20px;
+
+    border-right: 1px solid var(--about-border);
+
+}
+
+
+.about-value:first-child {
+
+    padding-left: 0;
+
+}
+
+
+.about-value:last-child {
+
+    border-right: 0;
+
+    padding-right: 0;
+
+}
+
+
+.about-value > i {
+
+    display: block;
+
+    font-size: 34px;
+
+    color: var(--about-purple);
+
+    margin-bottom: 15px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.about-value:hover > i {
+
+    color: var(--about-red);
+
+    transform: translateY(-4px);
+
+}
+
+
+.about-value h3 {
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    line-height: 1.5;
+
+    margin-bottom: 8px;
+
+}
+
+
+.about-value p {
+
+    color: var(--about-muted);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================================
+   09. MISSION AND VISION
+========================================================== */
+
+.about-purpose-section {
+
+    padding: 0 0 clamp(60px, 6vw, 100px);
+
+}
+
+
+.about-purpose-card {
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 25px;
+
+    height: 100%;
+
+    min-height: 185px;
+
+    padding: clamp(25px, 3vw, 40px);
+
+    border: 1px solid var(--about-border);
+
+    background: var(--about-soft);
+
+    transition:
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.about-purpose-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 0;
+
+    height: 3px;
+
+    background: var(--about-red);
+
+    transition: width 0.35s ease;
+
+}
+
+
+.about-purpose-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: var(--about-purple);
+
+    box-shadow: var(--about-shadow);
+
+}
+
+
+.about-purpose-card:hover::before {
+
+    width: 100%;
+
+}
+
+
+.about-purpose-icon {
+
+    flex-shrink: 0;
+
+    color: var(--about-purple);
+
+    font-size: 43px;
+
+    line-height: 1;
+
+    margin-top: 7px;
+
+}
+
+
+.about-purpose-card .about-kicker {
+
+    font-size: 12px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.about-purpose-card p {
+
+    position: relative;
+
+    z-index: 1;
+
+    font-size: 15px;
+
+    color: var(--about-dark);
+
+    line-height: 1.8;
+
+    margin-bottom: 0;
+
+}
+
+
+.about-purpose-number {
+
+    position: absolute;
+
+    right: 12px;
+
+    bottom: -30px;
+
+    font-size: 120px;
+
+    font-weight: 800;
+
+    color: rgba(76, 74, 137, 0.045);
+
+    pointer-events: none;
+
+}
+
+
+/* ==========================================================
+   10. OUR JOURNEY
+========================================================== */
+
+.about-journey {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    padding: clamp(60px, 7vw, 100px) 0;
+
+    background: linear-gradient(
+        130deg,
+        #25264b,
+        #383b69,
+        #4c4a89
+    );
+
+    color: var(--about-white);
+
+}
+
+
+.about-journey-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    background-image: repeating-radial-gradient(
+        ellipse at 100% 10%,
+        transparent 0,
+        transparent 24px,
+        rgba(255, 255, 255, 0.06) 25px,
+        transparent 26px
+    );
+
+    pointer-events: none;
+
+}
+
+
+.about-journey h2 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(30px, 3.7vw, 50px);
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    letter-spacing: -1.5px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.about-journey p {
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    color: #d9daec;
+
+}
+
+
+.about-stat-card {
+
+    height: 100%;
+
+    min-width: 0;
+
+    padding: clamp(18px, 2.5vw, 30px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+
+}
+
+
+.about-stat-card:hover {
+
+    transform: translateY(-5px);
+
+    background: rgba(255, 255, 255, 0.13);
+
+}
+
+
+.about-stat-card > i {
+
+    display: block;
+
+    color: #ffb1ba;
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.about-stat-card strong {
+
+    display: block;
+
+    color: var(--about-white);
+
+    font-size: clamp(35px, 4.5vw, 65px);
+
+    line-height: 1.2;
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+
+}
+
+
+.about-stat-card > span {
+
+    display: block;
+
+    color: #e3e4f0;
+
+    margin-top: 8px;
+
+    font-size: 13px;
+
+}
+
+
+.about-journey-note {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px;
+
+    border-left: 3px solid var(--about-red);
+
+    background: rgba(255, 255, 255, 0.07);
+
+}
+
+
+.about-journey-note i {
+
+    font-size: 28px;
+
+    color: #ffb1ba;
+
+}
+
+
+.about-journey-note p {
+
+    margin: 0;
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================================
+   11. LEADERSHIP SECTION
+========================================================== */
+
+.about-leadership-section {
+
+    background: var(--about-soft);
+
+}
+
+
+.about-leadership-slider {
+
+    position: relative;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.9fr)
+        minmax(0, 1.1fr);
+
+    align-items: center;
+
+    min-height: 520px;
+
+    padding: 45px 45px 0;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        135deg,
+        #e7e7f2,
+        #f1f1f7
+    );
+
+}
+
+
+.about-leadership-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background-image: repeating-radial-gradient(
+        ellipse at 100% 0%,
+        transparent 0,
+        transparent 30px,
+        rgba(76, 74, 137, 0.06) 31px,
+        transparent 32px
+    );
+
+}
+
+
+/* Management Information Card */
+
+.about-leader-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    background: rgba(255, 255, 255, 0.88);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    border-radius: 18px;
+
+    padding: clamp(25px, 3vw, 42px);
+
+    margin-bottom: 45px;
+
+    box-shadow: var(--about-shadow);
+
+}
+
+
+.about-leader-label {
+
+    display: block;
+
+    color: var(--about-red-dark);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.about-leader-content h3 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(27px, 3.2vw, 43px);
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    letter-spacing: -1.5px;
+
+    color: var(--about-purple);
+
+    margin-bottom: 10px;
+
+}
+
+
+.about-leader-position {
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    color: var(--about-dark);
+
+}
+
+
+.about-leader-divider {
+
+    height: 1px;
+
+    width: 100%;
+
+    background: var(--about-border);
+
+    margin: 24px 0;
+
+}
+
+
+.about-leader-content p {
+
+    font-size: 15px;
+
+    color: var(--about-muted);
+
+    line-height: 1.85;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* Portrait */
+
+.about-leader-portrait {
+
+    position: relative;
+
+    align-self: end;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: center;
+
+    min-width: 0;
+
+    height: 500px;
+
+}
+
+
+.about-leader-portrait img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    object-position: bottom center;
+
+}
+
+
+/* Placeholder for Missing Photographs */
+
+.about-leader-placeholder {
+
+    width: 85%;
+
+    height: 90%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #8c8da6;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    border-radius: 45% 45% 0 0;
+
+}
+
+
+.about-leader-placeholder i {
+
+    font-size: clamp(100px, 15vw, 220px);
+
+    line-height: 1.1;
+
+}
+
+
+.about-leader-placeholder span {
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+/* Slider Controls */
+
+.about-leader-controls {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+}
+
+
+.about-leader-counter {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--about-purple);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+.about-leader-counter-line {
+
+    width: 30px;
+
+    height: 1px;
+
+    background: var(--about-border);
+
+}
+
+
+.about-leader-arrows {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+
+.about-leader-arrows button {
+
+    width: 46px;
+
+    height: 46px;
+
+    border: 1px solid var(--about-purple);
+
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: var(--about-purple);
+
+    font-size: 18px;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+
+}
+
+
+.about-leader-arrows button:hover {
+
+    background: var(--about-purple);
+
+    color: var(--about-white);
+
+}
+
+
+/* ==========================================================
+   12. MEET OUR TEAM
+========================================================== */
+
+.about-team-section {
+
+    background: var(--about-white);
+
+}
+
+
+.about-team-filters {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.about-filter {
+
+    padding: 11px 20px;
+
+    border: 1px solid var(--about-border);
+
+    border-radius: 4px;
+
+    background: var(--about-white);
+
+    color: var(--about-dark);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+
+}
+
+
+.about-filter:hover {
+
+    border-color: var(--about-purple);
+
+    color: var(--about-purple);
+
+}
+
+
+.about-filter.active {
+
+    background: var(--about-purple);
+
+    border-color: var(--about-purple);
+
+    color: var(--about-white);
+
+}
+
+
+/* ==========================================================
+   13. INDIVIDUAL TEAM MEMBER CARDS
+========================================================== */
+
+.about-team-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    height: 100%;
+
+    overflow: hidden;
+
+    border: 1px solid var(--about-border);
+
+    border-radius: 10px;
+
+    background: var(--about-white);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.about-team-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: var(--about-shadow);
+
+}
+
+
+.about-team-image-wrap {
+
+    position: relative;
+
+    overflow: hidden;
+
+    width: 100%;
+
+    aspect-ratio: 6 / 7;
+
+    background: linear-gradient(
+        145deg,
+        #eeeeF5,
+        #dfe0ec
+    );
+
+}
+
+
+.about-team-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    object-position: bottom center;
+
+    transition: transform 0.6s ease;
+
+}
+
+
+.about-team-card:hover .about-team-image {
+
+    transform: scale(1.035);
+
+}
+
+
+.about-team-placeholder {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    color: #9395ad;
+
+}
+
+
+.about-team-placeholder i {
+
+    font-size: 85px;
+
+}
+
+
+.about-team-placeholder span {
+
+    font-size: 11px;
+
+}
+
+
+.about-team-image-wrap::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 0;
+
+    height: 3px;
+
+    background: var(--about-red);
+
+    transition: width 0.35s ease;
+
+}
+
+
+.about-team-card:hover .about-team-image-wrap::after {
+
+    width: 100%;
+
+}
+
+
+.about-team-content {
+
+    padding: 20px;
+
+    flex: 1;
+
+}
+
+
+.about-team-content h3 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+    color: var(--about-dark);
+
+    letter-spacing: -0.4px;
+
+    margin-bottom: 7px;
+
+}
+
+
+.about-team-content p {
+
+    color: var(--about-muted);
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================================
+   14. SHOW MORE BUTTON
+========================================================== */
+
+.about-team-more {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 35px;
+
+}
+
+
+.about-outline-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    padding: 15px 25px;
+
+    background: var(--about-white);
+
+    border: 1px solid var(--about-purple);
+
+    border-radius: 5px;
+
+    color: var(--about-purple);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+
+}
+
+
+.about-outline-button:hover {
+
+    background: var(--about-purple);
+
+    color: var(--about-white);
+
+}
+
+
+/* ==========================================================
+   15. CALL TO ACTION
+========================================================== */
+
+.about-cta-section {
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        120deg,
+        #4c4a89,
+        #25264b
+    );
+
+    padding: clamp(45px, 6vw, 85px) 0;
+
+    color: var(--about-white);
+
+}
+
+
+.about-cta-inner {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+}
+
+
+.about-cta-inner h2 {
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: clamp(30px, 3.5vw, 50px);
+
+    font-weight: 700;
+
+    letter-spacing: -1.5px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.about-cta-inner p {
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    max-width: 650px;
+
+    color: #e0e1ee;
+
+    margin-bottom: 0;
+
+}
+
+
+.about-button-white {
+
+    background: var(--about-white);
+
+    color: var(--about-purple);
+
+}
+
+
+.about-button-white .about-button-icon {
+
+    background: var(--about-purple);
+
+    color: var(--about-white);
+
+}
+
+
+.about-button-white:hover {
+
+    background: var(--about-red-dark);
+
+    color: var(--about-white);
+
+}
+
+
+/* ==========================================================
+   16. SCROLL ANIMATIONS
+========================================================== */
+
+.about-reveal {
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+
+}
+
+
+.about-reveal.about-pending {
+
+    opacity: 0;
+
+    transform: translateY(25px);
+
+}
+
+
+/* ==========================================================
+   17. ACCESSIBILITY
+========================================================== */
+
+.about-page a:focus-visible,
+.about-page button:focus-visible {
+
+    outline: 3px solid var(--about-red);
+
+    outline-offset: 4px;
+
+}
+
+
+.about-page [hidden] {
+
+    display: none !important;
+
+}
+
+
+/* ==========================================================
+   18. LAPTOP RESPONSIVENESS
+========================================================== */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .about-hero h1 {
+
+        font-size: 49px;
+
+    }
+
+
+    .about-hero-visual {
+
+        min-height: 500px;
+
+    }
+
+
+    .about-value {
+
+        padding-inline: 12px;
+
+    }
+
+
+    .about-leadership-slider {
+
+        padding-inline: 30px;
+
+    }
+
+
+    .about-leader-portrait {
+
+        height: 450px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   19. TABLET RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .about-hero-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 30px;
+
+    }
+
+
+    .about-hero-copy {
+
+        padding-right: 0;
+
+    }
+
+
+    .about-hero h1 {
+
+        font-size: clamp(48px, 7vw, 75px);
+
+    }
+
+
+    .about-hero-copy p {
+
+        max-width: 700px;
+
+    }
+
+
+    .about-hero-visual {
+
+        border-radius: 18px;
+
+        min-height: 420px;
+
+    }
+
+
+    .about-hero-gradient {
+
+        display: none;
+
+    }
+
+
+    .about-company-image {
+
+        aspect-ratio: 1.5;
+
+    }
+
+
+    .about-leadership-slider {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        padding: 25px 25px 0;
+
+        min-height: 420px;
+
+    }
+
+
+    .about-leader-content {
+
+        margin-bottom: 25px;
+
+    }
+
+
+    .about-leader-portrait {
+
+        height: 420px;
+
+    }
+
+
+    .about-purpose-card {
+
+        gap: 18px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   20. MOBILE RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .about-section {
+
+        padding: 55px 0;
+
+    }
+
+
+    .about-hero {
+
+        padding: 30px 0 40px;
+
+    }
+
+
+    .about-kicker {
+
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+
+    }
+
+
+    .about-kicker-line::after {
+
+        width: 28px;
+
+    }
+
+
+    .about-breadcrumb {
+
+        margin-bottom: 22px;
+
+    }
+
+
+    .about-hero h1 {
+
+        font-size: clamp(38px, 9.5vw, 58px);
+
+        letter-spacing: -0.05em;
+
+    }
+
+
+    .about-hero-copy p {
+
+        font-size: 15px;
+
+    }
+
+
+    .about-hero-visual {
+
+        min-height: 320px;
+
+        border-radius: 12px;
+
+    }
+
+
+    .about-hero-caption {
+
+        bottom: 12px;
+
+        right: 12px;
+
+        max-width: calc(100% - 24px);
+
+        padding: 12px 15px;
+
+        gap: 10px;
+
+    }
+
+
+    .about-hero-caption strong {
+
+        font-size: 10px;
+
+    }
+
+
+    .about-hero-caption span {
+
+        font-size: 9px;
+
+    }
+
+
+    .about-section-title {
+
+        font-size: 34px;
+
+    }
+
+
+    .about-paragraph {
+
+        font-size: 15px;
+
+    }
+
+
+    .about-company-visual {
+
+        margin: 10px;
+
+    }
+
+
+    .about-company-image {
+
+        aspect-ratio: 1.2;
+
+    }
+
+
+    .about-values-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 20px;
+
+    }
+
+
+    .about-value,
+    .about-value:first-child,
+    .about-value:last-child {
+
+        padding: 0 0 20px;
+
+        border-right: 0;
+
+        border-bottom: 1px solid var(--about-border);
+
+    }
+
+
+    .about-value:last-child {
+
+        border-bottom: 0;
+
+        padding-bottom: 0;
+
+    }
+
+
+    .about-purpose-section {
+
+        padding-bottom: 55px;
+
+    }
+
+
+    .about-purpose-card {
+
+        padding: 25px 20px;
+
+        gap: 18px;
+
+    }
+
+
+    .about-purpose-icon {
+
+        font-size: 33px;
+
+    }
+
+
+    .about-purpose-card p {
+
+        font-size: 14px;
+
+    }
+
+
+    .about-journey {
+
+        padding: 55px 0;
+
+    }
+
+
+    .about-stat-card {
+
+        padding: 20px 15px;
+
+    }
+
+
+    .about-stat-card strong {
+
+        font-size: 42px;
+
+    }
+
+
+    .about-stat-card > span {
+
+        font-size: 11px;
+
+    }
+
+
+    .about-leadership-slider {
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        padding: 20px 20px 0;
+
+        border-radius: 14px;
+
+    }
+
+
+    .about-leader-content {
+
+        padding: 24px;
+
+        margin-bottom: 10px;
+
+    }
+
+
+    .about-leader-content h3 {
+
+        font-size: 30px;
+
+    }
+
+
+    .about-leader-content p {
+
+        font-size: 14px;
+
+    }
+
+
+    .about-leader-position {
+
+        font-size: 15px;
+
+    }
+
+
+    .about-leader-portrait {
+
+        width: 100%;
+
+        height: 350px;
+
+    }
+
+
+    .about-section-heading {
+
+        margin-bottom: 28px;
+
+    }
+
+
+    .about-team-filters {
+
+        gap: 8px;
+
+    }
+
+
+    .about-filter {
+
+        font-size: 12px;
+
+        padding: 9px 12px;
+
+    }
+
+
+    .about-team-content {
+
+        padding: 15px;
+
+    }
+
+
+    .about-team-content h3 {
+
+        font-size: 16px;
+
+    }
+
+
+    .about-team-content p {
+
+        font-size: 12px;
+
+    }
+
+
+    .about-team-placeholder i {
+
+        font-size: 65px;
+
+    }
+
+
+    .about-team-placeholder span {
+
+        font-size: 10px;
+
+    }
+
+
+    .about-cta-inner {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}
+
+
+/* ==========================================================
+   21. SMALL MOBILE SCREENS
+========================================================== */
+
+@media (max-width: 375px) {
+
+    .about-hero h1 {
+
+        font-size: 36px;
+
+    }
+
+
+    .about-hero-visual {
+
+        min-height: 270px;
+
+    }
+
+
+    .about-purpose-card {
+
+        flex-direction: column;
+
+    }
+
+
+    .about-stat-card strong {
+
+        font-size: 35px;
+
+    }
+
+
+    .about-leadership-slider {
+
+        padding-inline: 12px;
+
+    }
+
+
+    .about-leader-content {
+
+        padding: 18px;
+
+    }
+
+
+    .about-leader-portrait {
+
+        height: 300px;
+
+    }
+
+
+    .about-team-content {
+
+        padding: 12px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   22. REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-page *,
+    .about-page *::before,
+    .about-page *::after {
+
+        transition: none !important;
+
+        animation: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+
+    .about-reveal.about-pending {
+
+        opacity: 1;
+
+        transform: none;
+
+    }
+
+
+    .about-page *:hover {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* ==========================================================
+   END OF THE ABOUT PAGE STYLESHEET
+========================================================== */
+
+/* ==========================================================
+   MANAGING DIRECTOR — COMPACT PORTRAIT
+========================================================== */
+.about-leadership-md .about-leader-portrait {
+    align-self: center;
+    align-items: center;
+    height: clamp(290px, 35vw, 420px);
+    margin-bottom: 45px;
+}
+
+.about-leadership-md .about-leader-portrait img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 14px;
+    box-shadow: 0 16px 36px rgba(37, 38, 75, .15);
+}
+
+@media (max-width: 991px) {
+    .about-leadership-md .about-leader-portrait {
+        margin-bottom: 25px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-leadership-md .about-leader-portrait {
+        width: 100%;
+        height: 300px;
+        margin-bottom: 20px;
+    }
+}

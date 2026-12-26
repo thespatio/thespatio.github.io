@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THE SPATIO | Geospatial Engineering</title>
+  <meta name="description" content="THE SPATIO responsive homepage designed with HTML, CSS, JavaScript and Bootstrap.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="navbar navbar-expand-lg sticky-top bg-white">
+    <div class="container">
+      <a class="navbar-brand brand" href="#">
+        <img src="assets/logo-spatio.png" alt="THE SPATIO logo" class="brand-logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+          <!-- Home Navigation -->
+<li class="nav-item"><a class="nav-link"href="index.html"aria-current="page">Home</a></li>
+<!-- About Us Navigation -->
+<li class="nav-item"><a class="nav-link" href="about.html"> About us </a></li>
+<!-- ==============================================
+     OUR BUSINESS NAVIGATION
+=============================================== -->
+<li class="nav-item dropdown">
+    <button class="nav-link dropdown-toggle"
+            type="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false">
+        Our Business
+    </button>
+    <ul class="dropdown-menu spatio-business-dropdown">
+        <!-- Sectors -->
+        <li>
+            <a class="dropdown-item"
+               href="sectors.html">
+                <i class="bi bi-globe2"></i>
+                <span>Sectors</span>
+                <i class="bi bi-chevron-right business-arrow"></i>
+            </a>
+        </li>
+        <!-- Divisions - Active Page -->
+        <li>
+            <a class="dropdown-item"
+               href="divisions.html">
+                <i class="bi bi-diagram-3"
+                   aria-hidden="true"></i>
+                <span>Divisions</span>
+                <i class="bi bi-chevron-right business-arrow"
+                   aria-hidden="true"></i>
+            </a>
+        </li>
+        <!-- Services -->
+        <li>
+            <a class="dropdown-item" href="services.html">
+                <i class="bi bi-layers" aria-hidden="true"></i>
+                <span>Services</span>
+                <i class="bi bi-chevron-right business-arrow" aria-hidden="true"></i>
+            </a>
+        </li>
+        <!-- Field of Activities -->
+<!-- Field of Activities - Active Page -->
+<li>
+    <a class="dropdown-item"
+       href="activities.html">
+        <i class="bi bi-map"
+           aria-hidden="true"></i>
+        <span>Field of Activities</span>
+        <i class="bi bi-chevron-right business-arrow"
+           aria-hidden="true"></i>
+    </a>
+</li>
+        <!-- Our Clients -->
+         <li><a class="dropdown-item" href="clients.html">
+             <i class="bi bi-people" aria-hidden="true"></i>
+             <span>Our Clients</span>
+             <i class="bi bi-chevron-right business-arrow" aria-hidden="true"></i>
+         </a></li></ul></li>
+          <li class="nav-item"><a class="nav-link" href="expertise.html">Expertise</a></li>
+          <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+         <!-- Gallery Navigation -->
+<li class="nav-item">
+    <a class="nav-link"
+       href="gallery.html">
+        Gallery
+    </a>
+</li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="hero" aria-label="Featured expertise">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-interval="5000">
+        <div class="carousel-inner" id="slides"></div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+    <section id="about" class="section section-soft">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <span class="eyebrow">Who we are</span>
+            <h2>Precision with purpose.</h2>
+            <p>Established in 2012, THE SPATIO combines geospatial technology and engineering insight to solve complex challenges with clarity, field experience and practical digital solutions.</p>
+            <a class="text-link" href="#approach">Explore more <span>↗</span></a>
+          </div>
+          <div class="col-lg-6 reveal">
+            <img class="feature-img elevated" src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80" alt="Engineering team reviewing plans" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- ================= OUR JOURNEY SECTION ================= -->
+<section id="journey" class="journey-section">
+    <div class="journey-pattern"></div>
+    <div class="container journey-container">
+        <!-- Section Heading -->
+        <div class="journey-heading reveal">
+            <span class="journey-label">
+                OUR JOURNEY
+            </span>
+            <h2>A legacy of precision.</h2>
+            <p>
+                Building expertise. Delivering solutions.
+                Creating impact.
+            </p>
+        </div>
+        <!-- Statistics -->
+        <div class="row g-4">
+            <!-- Established Card -->
+            <div class="col-lg-6 col-md-6 col-12 reveal">
+                <div class="journey-card">
+                    <div class="journey-card-top">
+                        <div class="journey-icon">
+                            <i class="bi bi-calendar3"></i>
+                        </div>
+                        <span class="journey-card-index">
+                            01
+                        </span>
+                    </div>
+                    <div class="journey-number">
+                        2012
+                    </div>
+                    <h3>Year Established</h3>
+                    <p>
+                        Our journey of excellence began.
+                    </p>
+                    <div class="journey-accent"></div>
+                </div>
+            </div>
+            <!-- Achievements Card -->
+            <div class="col-lg-6 col-md-6 col-12 reveal">
+                <div class="journey-card">
+                    <div class="journey-card-top">
+                        <div class="journey-icon">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <span class="journey-card-index">
+                            02
+                        </span>
+                    </div>
+                    <div class="journey-number">
+                        <span id="count">100</span><span class="journey-plus">+</span>
+                    </div>
+                    <h3>Achievements Reported</h3>
+                    <p>
+                        Experience that makes a difference.
+                    </p>
+                    <div class="journey-accent"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ================= END OUR JOURNEY ================= -->
+    <section id="services" class="section">
+      <div class="container">
+        <span class="eyebrow">What we do</span>
+        <h2>Expertise that moves projects forward.</h2>
+        <div class="row g-4 mt-2" id="servicesGrid"></div>
+      </div>
+    </section>
+    <section id="approach" class="section approach section-soft">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <img class="feature-img elevated" src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1200&q=80" alt="Field engineers inspecting an infrastructure site" loading="lazy">
+          </div>
+          <div class="col-lg-6 reveal">
+            <span class="eyebrow">Our approach</span>
+            <h2>Better decisions begin with better data.</h2>
+            <p>From field acquisition to digital analysis, we help translate complex spatial information into practical project outcomes across survey, infrastructure, GIS and engineering workflows.</p>
+            <a class="text-link" href="#contact">Explore more <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ================= SPATIO FOOTER ================= -->
+  <footer id="contact" class="spatio-footer">
+    <div class="spatio-footer-main">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+
+          <!-- Company branding -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <a href="#" class="spatio-footer-logo" aria-label="THE SPATIO home">
+              <img src="assets/logo-spatio.png" alt="THE SPATIO logo">
+            </a>
+            <p class="spatio-footer-description">
+              Professional geospatial and engineering solutions for planning,
+              infrastructure and digital decision-making.
+            </p>
+            <div class="spatio-footer-social" aria-label="Social media">
+              <!-- Replace these search links with verified company profile URLs. -->
+              <a href="https://www.facebook.com/search/pages/?q=THE%20SPATIO" target="_blank" rel="noopener noreferrer" aria-label="Find THE SPATIO on Facebook">
+                <i class="bi bi-facebook" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/search/results/companies/?keywords=THE%20SPATIO" target="_blank" rel="noopener noreferrer" aria-label="Find THE SPATIO on LinkedIn">
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <!-- Quick navigation -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <h3 class="spatio-footer-heading">Quick Links</h3>
+            <nav aria-label="Footer navigation">
+              <ul class="spatio-footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">Corporate</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="activities.html">Field of Activities</a></li>
+                <!-- Replace with dedicated page URLs when those pages are built. -->
+                <li><a href="https://thespatio.com/">Projects <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+                <li><a href="https://thespatio.com/">News <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+          <!-- Office and contact details -->
+          <div class="col-12 col-lg-5">
+            <h3 class="spatio-footer-heading">Contact Us</h3>
+            <address class="spatio-footer-contact">
+              <div class="spatio-footer-contact-item">
+                <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                <div>
+                  <span class="spatio-footer-label">Office Address</span>
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query=31.4993869,74.2726363" target="_blank" rel="noopener noreferrer">
+                    268, Kamran Block,<br>
+                    Allama Iqbal Town, Lahore, Pakistan.
+                  </a>
+                </div>
+              </div>
+              <div class="spatio-footer-contact-item">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <div>
+                  <span class="spatio-footer-label">Email</span>
+                  <a href="mailto:info@thespatio.com">info@thespatio.com</a>
+                </div>
+              </div>
+              <div class="spatio-footer-contact-item">
+                <i class="bi bi-phone" aria-hidden="true"></i>
+                <div>
+                  <span class="spatio-footer-label">Mobile</span>
+                  <a href="tel:+923001240268">+92-300-124-0268</a>
+                </div>
+              </div>
+              <div class="spatio-footer-contact-item">
+                <i class="bi bi-telephone" aria-hidden="true"></i>
+                <div>
+                  <span class="spatio-footer-label">Telephone</span>
+                  <a href="tel:+924235468982">+92-42-35468982</a>
+                </div>
+              </div>
+            </address>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Copyright and back-to-top navigation -->
+    <div class="spatio-footer-bottom">
+      <div class="container spatio-footer-bottom-inner">
+        <span>© 2026 THE SPATIO. All Rights Reserved.</span>
+        <a href="#" class="spatio-footer-top">
+          Back to top <i class="bi bi-arrow-up" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <!-- Floating WhatsApp contact: confirm this number is WhatsApp-enabled. -->
+  <a class="spatio-footer-whatsapp" href="https://wa.me/923219478251" target="_blank" rel="noopener noreferrer" aria-label="Contact THE SPATIO on WhatsApp" title="Chat on WhatsApp">
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+  </a>
+  <!-- ================= END SPATIO FOOTER ================= -->
+  <div class="modal fade" id="serviceModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-4" id="modalTitle"></h2>
+          <button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modalImage" class="w-100 mb-3 modal-image" alt="">
+          <p id="modalText"></p>
+          <a class="text-link" href="#contact" data-contact>Connect with us ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

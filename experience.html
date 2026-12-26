@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="Explore THE SPATIO’s project experience, aerial mapping and engineering achievements.">
+    <title>Experience | THE SPATIO</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+          rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+    <!-- Existing Website Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Experience Page Stylesheet -->
+    <link rel="stylesheet" href="experience.css">
+</head>
+<body class="experience-site">
+    <a class="skip" href="#main">
+        Skip to content
+    </a>
+    <!-- ==================================================
+         01. MAIN NAVIGATION BAR
+    =================================================== -->
+    <nav class="navbar navbar-expand-lg sticky-top bg-white">
+        <div class="container">
+            <!-- Original THE SPATIO Logo -->
+            <a class="navbar-brand brand"
+               href="index.html">
+                <img src="assets/logo-spatio.png"
+                     alt="THE SPATIO logo"
+                     class="brand-logo">
+            </a>
+            <!-- Responsive Mobile Menu -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#nav"
+                    aria-controls="nav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Main Navigation -->
+            <div class="collapse navbar-collapse"
+                 id="nav">
+                <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                    <!-- Home -->
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="index.html">
+                            Home
+                        </a>
+                    </li>
+                    <!-- About Us -->
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="about.html">
+                            About us
+                        </a>
+                    </li>
+                    <!-- =====================================
+                         OUR BUSINESS DROPDOWN
+                    ====================================== -->
+                    <li class="nav-item dropdown">
+                        <button class="nav-link dropdown-toggle"
+                                type="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                            Our Business
+                        </button>
+                        <ul class="dropdown-menu spatio-business-dropdown">
+                            <!-- Sectors -->
+                            <li>
+                                <a class="dropdown-item"
+                                   href="sectors.html">
+                                    <i class="bi bi-globe2"></i>
+                                    <span>Sectors</span>
+                                    <i class="bi bi-chevron-right business-arrow"></i>
+                                </a>
+                            </li>
+                            <!-- Divisions -->
+                            <li>
+                                <a class="dropdown-item"
+                                   href="divisions.html"
+                                   >
+                                    <i class="bi bi-diagram-3"></i>
+                                    <span>Divisions</span>
+                                    <i class="bi bi-chevron-right business-arrow"></i>
+                                </a>
+                            </li>
+                            <!-- Services -->
+                            <li>
+                                <a class="dropdown-item"
+                                   href="services.html">
+                                    <i class="bi bi-layers"></i>
+                                    <span>Services</span>
+                                    <i class="bi bi-chevron-right business-arrow"></i>
+                                </a>
+                            </li>
+                            <!-- Field of Activities -->
+                            <li>
+                                <a class="dropdown-item"
+                                   href="activities.html">
+                                    <i class="bi bi-map"></i>
+                                    <span>Field of Activities</span>
+                                    <i class="bi bi-chevron-right business-arrow"></i>
+                                </a>
+                            </li>
+                            <!-- Our Clients -->
+                            <li>
+                                <a class="dropdown-item" href="clients.html">
+                                    <i class="bi bi-people" aria-hidden="true"></i>
+                                    <span>Our Clients</span>
+                                    <i class="bi bi-chevron-right business-arrow" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <!-- Expertise -->
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="expertise.html">
+                            Expertise
+                        </a>
+                    </li>
+                    <!-- Experience -->
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="experience.html" aria-current="page">
+                            Experience
+                        </a>
+                    </li>
+                    <!-- Gallery -->
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="gallery.html">
+                            Gallery
+                        </a>
+                    </li>
+                    <!-- Contact -->
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ==================================================
+         MAIN EXPERIENCE PAGE
+    =================================================== -->
+    <main id="main" class="xp-page">
+    <!-- 01. Editorial hero -->
+    <section class="xp-hero">
+        <div class="container xp-hero-grid">
+            <div class="xp-copy">
+                <div class="xp-crumb"><a href="index.html">Home</a> / Experience</div>
+                <span class="xp-kicker">THE SPATIO — OUR EXPERIENCE</span>
+                <h1>Experience that <em>shapes progress.</em></h1>
+                <p>From feasibility and detailed design to project management, our geospatial and engineering expertise supports infrastructure and hydropower development.</p>
+                <a class="xp-button" href="#achievements">Explore our experience <span aria-hidden="true">↘</span></a>
+            </div>
+            <figure class="xp-hero-photo">
+                <img src="assets/experience/hero-hd.webp" alt="Illustrative aerial photograph of a hydropower dam in a mountainous landscape" fetchpriority="high">
+                <figcaption>SPATIAL INTELLIGENCE · ENGINEERING</figcaption>
+            </figure>
+        </div>
+    </section>
+    <!-- 02. Published achievements -->
+    <section id="achievements" class="xp-achievements container">
+        <span class="xp-kicker">01 — EXPERIENCE IN NUMBERS</span>
+        <h2>A record of delivery.</h2>
+        <div class="xp-stats">
+            <article><i class="bi bi-building-check" aria-hidden="true"></i><strong>150+</strong><h3>Completed projects</h3></article>
+            <article><i class="bi bi-globe2" aria-hidden="true"></i><strong>20,000+ <small>km²</small></strong><h3>Aerial mapping</h3></article>
+            <article><i class="bi bi-camera" aria-hidden="true"></i><strong>90+</strong><h3>UAV / LiDAR mapping projects</h3></article>
+        </div>
+    </section>
+    <!-- 03. Mapping experience -->
+    <section class="xp-mapping">
+        <div class="container xp-feature">
+            <figure><img src="assets/experience/mapping-hd.webp" alt="Illustrative photograph of engineers using drone and GNSS survey equipment in the field" loading="lazy"></figure>
+            <div><span class="xp-kicker">02 — MAPPING EXPERIENCE</span><h2>Mapping with precision.</h2><p>UAV and LiDAR technologies underpin our aerial surveys, three-dimensional modelling and spatial data solutions.</p><a class="xp-link" href="services.html#uav-mapping">Explore mapping services ↗</a></div>
+        </div>
+    </section>
+    <!-- 04. Sector achievements -->
+    <section class="container xp-portfolio">
+        <span class="xp-kicker">03 — MULTIDISCIPLINARY EXPERIENCE</span>
+        <h2>Expertise across industries.</h2>
+        <div class="xp-cards">
+            <article class="xp-card xp-card-renewable">
+                <figure class="xp-card-photo"><img src="assets/experience/renewable-hd.webp" alt="Illustrative aerial photograph of solar panels and wind turbines" loading="lazy" decoding="async"></figure>
+                <i class="bi bi-sun" aria-hidden="true"></i>
+                <strong>6+</strong>
+                <h3>Solar, wind and floating solar projects</h3>
+                <a href="services.html#renewable-energy" class="xp-link">Related services ↗</a>
+            </article>
+            <article class="xp-card xp-card-geotechnics">
+                <figure class="xp-card-photo"><img src="assets/experience/geotechnics-hd.webp" alt="Illustrative photograph of engineers conducting a geotechnical drilling investigation" loading="lazy" decoding="async"></figure>
+                <i class="bi bi-layers" aria-hidden="true"></i>
+                <strong>10+</strong>
+                <h3>Geology and geotechnics projects</h3>
+                <a href="services.html#geology-geotechnics" class="xp-link">Related services ↗</a>
+            </article>
+            <article class="xp-card xp-card-cadastre">
+                <figure class="xp-card-photo"><img src="assets/experience/cadastre-hd.webp" alt="Illustrative aerial photograph with cadastral parcel boundary overlays" loading="lazy" decoding="async"></figure>
+                <i class="bi bi-map" aria-hidden="true"></i>
+                <strong>10+</strong>
+                <h3>GIS and cadastre mapping projects</h3>
+                <a href="services.html#gis-development" class="xp-link">Related services ↗</a>
+            </article>
+            <article class="xp-card xp-card-hydrology">
+                <figure class="xp-card-photo"><img src="assets/experience/hydrology-hd.webp" alt="Illustrative aerial photograph of a river corridor and flood protection infrastructure" loading="lazy" decoding="async"></figure>
+                <i class="bi bi-water" aria-hidden="true"></i>
+                <strong>10+</strong>
+                <h3>Hydrology, hydraulics and flood protection projects</h3>
+                <a href="services.html#hydrology-hydraulics" class="xp-link">Related services ↗</a>
+            </article>
+        </div>
+    </section>
+    <!-- 05. National reach -->
+    <section class="xp-reach">
+        <div class="container xp-feature">
+            <div><span class="xp-kicker">04 — NATIONAL REACH</span><h2>Across Pakistan.</h2><p>Our national practice serves every province, with experience in dams, transportation, flood protection, geology, land surveys and digital mapping.</p><a class="xp-link" href="gallery.html">Explore our gallery ↗</a></div>
+            <figure><img src="assets/experience/land-hd.webp" alt="Illustrative aerial photograph of irrigated agricultural land and rural infrastructure" loading="lazy"></figure>
+        </div>
+        <div class="container"><p class="xp-image-credit">Photography-style visuals are AI-generated illustrations of our fields of expertise, not photographs of specific THE SPATIO projects.</p></div>
+    </section>
+</main>
+<footer id="contact"
+            class="spatio-footer">
+        <div class="spatio-footer-main">
+            <div class="container">
+                <div class="row g-5 align-items-start">
+                    <!-- Company Branding -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <a href="index.html"
+                           class="spatio-footer-logo"
+                           aria-label="THE SPATIO home">
+                            <img src="assets/logo-spatio.png"
+                                 alt="THE SPATIO logo">
+                        </a>
+                        <p class="spatio-footer-description">
+                            Professional geospatial and engineering
+                            solutions for planning, infrastructure
+                            and digital decision-making.
+                        </p>
+                        <!-- Social Media -->
+                        <div class="spatio-footer-social"
+                             aria-label="Social media">
+                            <a href="https://www.facebook.com/search/pages/?q=THE%20SPATIO"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Find THE SPATIO on Facebook">
+                                <i class="bi bi-facebook"
+                                   aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/search/results/companies/?keywords=THE%20SPATIO"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Find THE SPATIO on LinkedIn">
+                                <i class="bi bi-linkedin"
+                                   aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Quick Links -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h3 class="spatio-footer-heading">
+                            Quick Links
+                        </h3>
+                        <nav aria-label="Footer navigation">
+                            <ul class="spatio-footer-links">
+                                <li>
+                                    <a href="index.html">Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html">Corporate</a>
+                                </li>
+                                <li>
+                                    <a href="sectors.html">Sectors</a>
+                                </li>
+                                <li>
+                                    <a href="divisions.html">Divisions</a>
+                                </li>
+                                <li>
+                                    <a href="services.html">Services</a>
+                                </li>
+                                <li>
+                                    <a href="activities.html">
+                                        Field of Activities
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="gallery.html">Gallery</a>
+                                </li>
+                                <li>
+                                    <a href="contact.html">Contact</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <!-- Contact Information -->
+                    <div class="col-12 col-lg-5">
+                        <h3 class="spatio-footer-heading">
+                            Contact Us
+                        </h3>
+                        <address class="spatio-footer-contact">
+                            <!-- Head Office Address -->
+                            <div class="spatio-footer-contact-item">
+                                <i class="bi bi-geo-alt"
+                                   aria-hidden="true"></i>
+                                <div>
+                                    <span class="spatio-footer-label">
+                                        Office Address
+                                    </span>
+                                    <a href="https://www.google.com/maps/search/?api=1&amp;query=31.4993869,74.2726363"
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+                                        268, Kamran Block,<br>
+                                        Allama Iqbal Town, Lahore, Pakistan.
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Email -->
+                            <div class="spatio-footer-contact-item">
+                                <i class="bi bi-envelope"
+                                   aria-hidden="true"></i>
+                                <div>
+                                    <span class="spatio-footer-label">
+                                        Email
+                                    </span>
+                                    <a href="mailto:info@thespatio.com">
+                                        info@thespatio.com
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Mobile -->
+                            <div class="spatio-footer-contact-item">
+                                <i class="bi bi-phone"
+                                   aria-hidden="true"></i>
+                                <div>
+                                    <span class="spatio-footer-label">
+                                        Mobile
+                                    </span>
+                                    <a href="tel:+923001240268">
+                                        +92-300-124-0268
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Telephone -->
+                            <div class="spatio-footer-contact-item">
+                                <i class="bi bi-telephone"
+                                   aria-hidden="true"></i>
+                                <div>
+                                    <span class="spatio-footer-label">
+                                        Telephone
+                                    </span>
+                                    <a href="tel:+924235468982">
+                                        +92-42-35468982
+                                    </a>
+                                </div>
+                            </div>
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright -->
+        <div class="spatio-footer-bottom">
+            <div class="container spatio-footer-bottom-inner">
+                <span>
+                    © 2026 THE SPATIO. All Rights Reserved.
+                </span>
+                <a href="#"
+                   class="spatio-footer-top">
+                    Back to top
+                    <i class="bi bi-arrow-up"
+                       aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <!-- ==================================================
+         06. FLOATING WHATSAPP BUTTON
+    =================================================== -->
+    <a class="spatio-footer-whatsapp"
+       href="https://wa.me/923219478251"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contact THE SPATIO on WhatsApp"
+       title="Chat on WhatsApp">
+        <i class="bi bi-whatsapp"
+           aria-hidden="true"></i>
+    </a>
+    <!-- ==================================================
+         07. JAVASCRIPT FILES
+    =================================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="experience.js"></script>
+</body>
+</html>
