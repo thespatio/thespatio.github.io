@@ -1,0 +1,27 @@
+Additional reference imagery — THE SPATIO Expertise page
+These examples demonstrate technical outputs; they are not THE SPATIO project deliverables.
+All four USGS examples are designated Public Domain on the linked source pages.
+
+usgs-detroit-point-cloud.jpg
+USGS, Office of Communications, May 2024 (approx.).
+Lidar point cloud image of Detroit, Michigan (3DEP).
+https://www.usgs.gov/media/images/lidar-point-cloud-image-detroit-michigan
+
+usgs-denver-point-cloud.jpg
+USGS, National Geospatial Program, Jason Stoker, 2016 (approx.).
+Lidar point cloud, Denver, CO.
+https://www.usgs.gov/media/images/lidar-point-cloud-denver-co
+
+usgs-valley-ortho.jpg
+USGS, Western Ecological Research Center.
+Orthoimage of a burned valley, Whiskeytown National Recreation Area.
+https://www.usgs.gov/media/images/orthoimages-combine-aerial-photos-elevation-data
+
+usgs-uav-orthomosaic-dsm.jpg
+USGS, Pacific Coastal and Marine Science Center, February 22, 2021.
+Logan, J.B., Grossman, E.E., VanArendonk, N.R., and Horner, L.
+Examples of orthomosaic imagery and digital surface models (Tacoma, WA).
+https://www.usgs.gov/media/images/examples-orthomosaic-imagery-and-digital-surface-models
+
+Other images are reused from assets already supplied in this website project.
+The high-definition experience illustrations are AI-generated imagery, not verified project photographs.
