@@ -12,43 +12,75 @@
 const slides = [
 
     {
-        kicker: 'Geospatial intelligence',
+        kicker: '',
 
-        title: 'Mapping today.<br>Engineering tomorrow.',
+        title: 'From Geospatial Intelligence<br>to Engineering Solutions',
 
-        text: 'Spatial intelligence and engineering expertise for a changing world.',
+        text: 'Geospatial • Engineering • Geotechnics',
 
-        image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=80'
+        image: 'assets/spatio-building-slider.webp',
+
+        variant: 'building'
     },
 
     {
-        kicker: 'Survey & mapping',
+        kicker: 'Geospatial Intelligence & GIS',
 
-        title: 'Capture better.<br>Plan smarter.',
+        title: 'Spatial data.<br>Intelligent decisions.',
 
-        text: 'Transform field observations into reliable spatial information with modern survey workflows.',
+        text: 'Turning geospatial information into meaningful insights for planning, governance and digital transformation.',
 
-        image: 'https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1800&q=80'
+        image: 'assets/spatio-gis-slider.webp',
+
+        variant: 'geospatial'
     },
 
     {
-        kicker: 'Engineering solutions',
+        kicker: 'Geodesy & Precision Surveying',
 
-        title: 'Data that builds<br>the future.',
+        title: 'Precision today.<br>Possibilities tomorrow.',
 
-        text: 'Geospatial insight for infrastructure, engineering studies and project decision-making.',
+        text: 'Reliable geodetic networks, GNSS positioning and engineering surveys for complex projects.',
 
-        image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=80'
+        image: 'assets/spatio-geodesy-slider.webp',
+
+        variant: 'geospatial'
     },
 
     {
-        kicker: 'Our people',
+        kicker: 'UAV Mapping & Photogrammetry',
 
-        title: 'Expertise.<br>Working together.',
+        title: 'Mapping from<br>a new perspective.',
 
-        text: 'Connecting field experience with digital engineering for practical project outcomes.',
+        text: 'High-resolution aerial mapping and photogrammetry for accurate, actionable spatial information.',
 
-        image: 'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1800&q=80'
+        image: 'assets/spatio-uav-slider.webp',
+
+        variant: 'geospatial'
+    },
+
+    {
+        kicker: 'LiDAR & 3D Reality Capture',
+
+        title: 'Physical reality.<br>Digital intelligence.',
+
+        text: 'Detailed point clouds and 3D spatial models for infrastructure, engineering and asset management.',
+
+        image: 'assets/spatio-lidar-slider.webp',
+
+        variant: 'geospatial'
+    },
+
+    {
+        kicker: 'Hydrology & Environmental Engineering',
+
+        title: 'Engineering a<br>sustainable future.',
+
+        text: 'Spatial analysis and engineering insight for water resources, terrain and environmental planning.',
+
+        image: 'assets/spatio-hydrology-slider.webp',
+
+        variant: 'geospatial'
     }
 
 ];
@@ -144,14 +176,20 @@ document.addEventListener('DOMContentLoaded', function () {
 
             <div class="carousel-item ${i === 0 ? 'active' : ''}">
 
-                <div class="hero-slide"
-                     style="background-image: url('${slide.image}')">
+                <div class="hero-slide${slide.variant ? ` hero-slide--${slide.variant}` : ''}">
+
+                    <img class="hero-banner-image"
+                         src="${slide.image}"
+                         alt=""
+                         width="1672"
+                         height="941"
+                         loading="eager"
+                         decoding="async"
+                         fetchpriority="${i === 0 ? 'high' : 'auto'}">
 
                     <div class="container hero-content">
 
-                        <span class="eyebrow">
-                            ${slide.kicker}
-                        </span>
+                        ${slide.kicker ? `<span class="eyebrow">${slide.kicker}</span>` : ''}
 
                         <h1>
                             ${slide.title}
@@ -162,7 +200,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         </p>
 
                         <a class="text-link"
-                           href="${i === 3 ? '#about' : '#services'}">
+                           href="${slide.href || '#services'}">
 
                             Discover our expertise
 
@@ -191,32 +229,22 @@ document.addEventListener('DOMContentLoaded', function () {
             '(prefers-reduced-motion: reduce)'
         ).matches;
 
-        bootstrap.Carousel.getOrCreateInstance(
-
+        const heroCarousel = bootstrap.Carousel.getOrCreateInstance(
             heroCarouselEl,
-
             {
-                interval: reducedMotion ? false : 5000,
-
+                interval: 3000,
                 ride: false,
-
-                pause: 'hover',
-
+                pause: false,
                 touch: true,
-
                 keyboard: true,
-
                 wrap: true
             }
-
         );
 
+        // Advance automatically every 3 seconds; no visible pause button.
+        // Honor visitors' reduced-motion preference.
         if (!reducedMotion) {
-
-            bootstrap.Carousel
-                .getInstance(heroCarouselEl)
-                .cycle();
-
+            heroCarousel.cycle();
         }
 
     }
